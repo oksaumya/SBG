@@ -1,0 +1,1768 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SBG End-Sem Notes — Strategies for Business Growth</title>
+<style>
+:root{
+  --bg:#fbfaf7; --card:#ffffff; --ink:#1d1f24; --muted:#5d6270; --line:#e4e1d8;
+  --accent:#9b1c31; --accent-soft:#f7e8ea;
+  --blue:#1f4e8c; --blue-soft:#e8f0fb;
+  --green:#1d6b45; --green-soft:#e5f4ec;
+  --amber:#8a5a00; --amber-soft:#fdf3dc;
+  --red:#a1262b; --red-soft:#fbe7e7;
+  --violet:#5b3a99; --violet-soft:#efe9fa;
+  --code:#f3f1ec;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#15161a; --card:#1d1f25; --ink:#e9e7e2; --muted:#a6a9b3; --line:#30333b;
+    --accent:#ff7b8e; --accent-soft:#3a2128;
+    --blue:#8db8f2; --blue-soft:#1b2738;
+    --green:#7fd3a6; --green-soft:#17291f;
+    --amber:#f1c467; --amber-soft:#2e2615;
+    --red:#ff8f8f; --red-soft:#341b1c;
+    --violet:#c3a8f5; --violet-soft:#261f36;
+    --code:#25272e;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--blue)}
+.layout{display:grid;grid-template-columns:270px 1fr;min-height:100vh}
+nav.side{position:sticky;top:0;height:100vh;overflow:auto;border-right:1px solid var(--line);padding:18px 14px 40px;background:var(--card)}
+nav.side h2{font-size:15px;margin:0 0 4px;color:var(--accent);letter-spacing:.02em}
+nav.side p.small{margin:0 0 12px;color:var(--muted);font-size:12.5px}
+nav.side a{display:block;text-decoration:none;color:var(--ink);font-size:13.5px;padding:3px 8px;border-radius:6px}
+nav.side a:hover{background:var(--accent-soft)}
+nav.side .grp{margin:12px 0 2px;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding-left:8px}
+main{max-width:980px;padding:28px 34px 80px}
+header.hero{border-bottom:3px solid var(--accent);padding-bottom:14px;margin-bottom:18px}
+header.hero h1{margin:0;font-size:30px;line-height:1.2}
+header.hero p{margin:6px 0 0;color:var(--muted)}
+h2.unit{margin:46px 0 6px;font-size:24px;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:6px}
+h2.unit small{display:block;font-size:13px;color:var(--muted);font-weight:500}
+section.topic{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin:16px 0}
+section.topic h3{margin:0 0 6px;font-size:19px}
+section.topic h4{margin:14px 0 4px;font-size:15.5px}
+.one{font-size:15.5px;background:var(--code);border-left:4px solid var(--accent);padding:8px 12px;border-radius:6px;margin:6px 0 10px}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:20px;margin-left:6px;vertical-align:middle}
+.tag.ppt{background:var(--blue-soft);color:var(--blue)}
+.tag.qb{background:var(--green-soft);color:var(--green)}
+.tag.syl{background:var(--amber-soft);color:var(--amber)}
+.tag.hot{background:var(--red-soft);color:var(--red)}
+.box{border-radius:8px;padding:9px 13px;margin:10px 0;font-size:15px}
+.box b.t{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+.key{background:var(--blue-soft);border-left:4px solid var(--blue)}
+.key b.t{color:var(--blue)}
+.eg{background:var(--green-soft);border-left:4px solid var(--green)}
+.eg b.t{color:var(--green)}
+.tip{background:var(--amber-soft);border-left:4px solid var(--amber)}
+.tip b.t{color:var(--amber)}
+.warn{background:var(--red-soft);border-left:4px solid var(--red)}
+.warn b.t{color:var(--red)}
+.mem{background:var(--violet-soft);border-left:4px solid var(--violet)}
+.mem b.t{color:var(--violet)}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+th{background:var(--code)}
+ul,ol{padding-left:22px;margin:6px 0}
+li{margin:2px 0}
+.m2{display:grid;grid-template-columns:auto 1fr 1fr;gap:4px;margin:12px 0;font-size:14px}
+.m2 .ax{font-weight:600;color:var(--muted);font-size:12.5px;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px}
+.m2 .c{border-radius:8px;padding:10px;min-height:84px}
+.m2 .c b{display:block;font-size:15px}
+.c.g1{background:var(--green-soft)} .c.g2{background:var(--blue-soft)} .c.g3{background:var(--amber-soft)} .c.g4{background:var(--red-soft)}
+.ge{display:grid;grid-template-columns:110px repeat(3,1fr);gap:4px;font-size:13.5px;margin:10px 0}
+.ge div{padding:8px;border-radius:6px;text-align:center}
+.ge .h{font-weight:600;color:var(--muted);background:none}
+.ge .inv{background:var(--green-soft);color:var(--green);font-weight:600}
+.ge .sel{background:var(--amber-soft);color:var(--amber);font-weight:600}
+.ge .har{background:var(--red-soft);color:var(--red);font-weight:600}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px;margin:10px 0}
+.flow .s{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:14px;flex:1 1 120px}
+.flow .s b{display:block}
+.flow .ar{align-self:center;color:var(--muted);font-weight:700}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:4px;margin:10px 0}
+.pyr div{padding:7px;text-align:center;border-radius:6px;font-size:14px}
+.water{list-style:none;padding:0;margin:10px 0;counter-reset:w}
+.water li{counter-increment:w;background:var(--code);border-left:6px solid var(--accent);border-radius:6px;padding:6px 10px;margin:4px 0}
+.water li::before{content:counter(w) ". ";font-weight:700;color:var(--accent)}
+details{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:8px 0;background:var(--card)}
+details summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:6px}
+.q{margin:10px 0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.q .qq{font-weight:600}
+.q .opts{color:var(--muted);font-size:14px;margin:3px 0}
+.q details{border:none;padding:0;margin:4px 0 0;background:none}
+.q details summary{color:var(--blue);font-size:14px}
+.ans{background:var(--green-soft);border-radius:6px;padding:6px 10px;font-size:14.5px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--code);padding:1px 5px;border-radius:4px;font-size:14px}
+.formula{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--code);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:14.5px;white-space:pre-wrap}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.check label{display:block;padding:2px 0;font-size:14.5px}
+.check input{margin-right:8px}
+.progress{font-size:13px;color:var(--muted)}
+.muted{color:var(--muted)}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  nav.side{position:relative;height:auto;border-right:none;border-bottom:1px solid var(--line)}
+  main{padding:18px 14px 60px}
+  .cols{grid-template-columns:1fr}
+}
+@media print{
+  nav.side{display:none}
+  .layout{display:block}
+  details{border:none}
+  details > *{display:block}
+  section.topic{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav class="side">
+  <h2>SBG End-Sem Notes</h2>
+  <p class="small">Strategies for Business Growth · Prof. Vivek Vohra</p>
+  <a href="#start">⭐ Start here: exam pattern</a>
+  <a href="#numbers">🔢 Must-remember numbers</a>
+  <div class="grp">Unit 1 · Foundations</div>
+  <a href="#strategy">What is strategy</a>
+  <a href="#blocks">9 building blocks (policy, program…)</a>
+  <a href="#policy-vs-strategy">Policy vs Strategy</a>
+  <a href="#principles">10 principles</a>
+  <a href="#smmodel">Strategic Mgmt Model + POLC</a>
+  <a href="#levels">Corporate / SBU / Functional</a>
+  <div class="grp">Unit 1 · Analysis tools</div>
+  <a href="#scanning">Scanning & forecasting</a>
+  <a href="#pestel">PESTEL</a>
+  <a href="#five">Porter's Five Forces</a>
+  <a href="#swot">SWOT & industry analysis</a>
+  <a href="#valuechain">Value chain & cost analysis</a>
+  <a href="#competence">Competencies & VRIO</a>
+  <a href="#resources">4 types of resources</a>
+  <div class="grp">Unit 2 · Growth strategies</div>
+  <a href="#grand">Grand strategies</a>
+  <a href="#tows">TOWS matrix</a>
+  <a href="#ansoff">Ansoff matrix</a>
+  <a href="#diversification">Diversification</a>
+  <a href="#integration">Vertical / horizontal integration</a>
+  <a href="#organic">Organic vs inorganic + entry modes</a>
+  <a href="#generic">Porter's generic strategies</a>
+  <a href="#leader">Leader / challenger / follower</a>
+  <div class="grp">Unit 3 · Inorganic growth</div>
+  <a href="#ma">Mergers, acquisitions, takeovers</a>
+  <a href="#synergy">Synergy & why M&A fails</a>
+  <a href="#jv">Joint ventures & alliances</a>
+  <div class="grp">Portfolio tools</div>
+  <a href="#bcg">BCG matrix</a>
+  <a href="#ge">GE–McKinsey matrix</a>
+  <a href="#hofer">Hofer's matrix</a>
+  <div class="grp">Execution & control</div>
+  <a href="#7s">McKinsey 7S</a>
+  <a href="#bsc">Balanced Scorecard</a>
+  <a href="#implement">Implementation, SAF, CSF</a>
+  <a href="#control">Strategic control</a>
+  <a href="#sixsigma">Six Sigma, MBO, MBE, SIS</a>
+  <a href="#decision">Decision-making & planning</a>
+  <div class="grp">Unit 4 · Distress & turnaround</div>
+  <a href="#triggers">Distress triggers & warning signs</a>
+  <a href="#liquidity">Liquidity vs Solvency</a>
+  <a href="#zscore">Altman Z-score</a>
+  <a href="#turnaround">Turnaround stages</a>
+  <a href="#pillars">4 pillars + IBM case</a>
+  <a href="#finrest">Financial restructuring</a>
+  <a href="#ibc">IBC process & waterfall</a>
+  <div class="grp">Unit 5 · Restructuring</div>
+  <a href="#stratrest">Strategic restructuring</a>
+  <a href="#divest">Divest / demerge / carve-out</a>
+  <a href="#oprest">Operational restructuring</a>
+  <a href="#orgrest">Organizational restructuring</a>
+  <div class="grp">Unit 6 · Governance & ESG</div>
+  <a href="#gov">Corporate governance & agency</a>
+  <a href="#board">Boards & India's rules</a>
+  <a href="#cases-gov">Satyam & Tata–Mistry</a>
+  <a href="#ethics">Ethics, Carroll, CSR</a>
+  <a href="#esg">ESG, BRSR, materiality</a>
+  <div class="grp">Practice</div>
+  <a href="#formulas">📐 Formula sheet</a>
+  <a href="#quiz4">📝 Quiz 4 Set B solved (30)</a>
+  <a href="#qbd">📝 Question bank Section D solved</a>
+  <a href="#extra">📝 Extra numerical practice</a>
+  <a href="#casec">🧩 Part C case answers</a>
+  <a href="#terms">📖 Terms of the day</a>
+  <a href="#companies">🇮🇳 10 Indian examples</a>
+  <a href="#checklist">✅ Final checklist</a>
+</nav>
+<main>
+<header class="hero">
+  <h1>Strategies for Business Growth — End-Sem Notes</h1>
+  <p>Short, simple notes for every topic in your syllabus, PPTs and question bank, with solved numericals. Tags show where each topic comes from:
+  <span class="tag ppt">PPT</span> taught in class ·
+  <span class="tag qb">QB</span> in the 100-question bank ·
+  <span class="tag syl">Syllabus only</span> no slides, but it can still come ·
+  <span class="tag hot">High chance</span></p>
+</header>
+
+<section class="topic" id="start">
+  <h3>⭐ Start here: how the exam works</h3>
+  <table>
+    <tr><th>Part</th><th>What</th><th>Choice</th><th>Marks</th><th>Time to spend</th></tr>
+    <tr><td>A</td><td>Short answer, 30–40 words</td><td>Any 4 of 5</td><td>4 × 3 = 12</td><td>~4 min each</td></tr>
+    <tr><td>B</td><td>Descriptive, 80–100 words</td><td>Any 3 of 4</td><td>3 × 4 = 12</td><td>~8 min each</td></tr>
+    <tr><td>C</td><td>Case study / long answer with parts (a), (b), (c)</td><td>Both compulsory</td><td>2 × 8 = 16</td><td>~20 min each</td></tr>
+  </table>
+  <p class="muted">Total 40 marks · 3 hours · no calculator, so the numbers are kept easy.</p>
+  <div class="box tip"><b class="t">The answer formula that scores</b>
+    <ol>
+      <li><b>Define it</b> in one line (the rule).</li>
+      <li><b>Say why it exists</b> (the reason). A definition alone gets about half marks.</li>
+      <li><b>Give one Indian example</b>. Almost every descriptive answer has 1 mark for this.</li>
+      <li>For "evaluate / recommend / which is best", <b>end with one plain sentence giving your verdict</b>.</li>
+      <li>Draw the framework (Ansoff, BCG, BSC, Mendelow grid) if you can. A drawing earns marks and saves writing.</li>
+      <li>For comparisons, <b>use a table</b>. It is faster to write and easier to mark.</li>
+    </ol>
+  </div>
+  <div class="box warn"><b class="t">Don't lose easy marks</b>Answer only 4 in Part A and 3 in Part B. Label Part C answers (a), (b), (c). Keep 5 minutes at the end to check.</div>
+</section>
+
+<section class="topic" id="numbers">
+  <h3>🔢 Numbers you must remember <span class="tag hot">High chance</span></h3>
+  <table>
+    <tr><th>What</th><th>Number</th></tr>
+    <tr><td>CSR spend</td><td><b>2%</b> of <b>average net profit of the last 3 years</b>. Applies if net worth ≥ ₹500 cr OR turnover ≥ ₹1,000 cr OR net profit ≥ ₹5 cr</td></tr>
+    <tr><td>Independent directors (listed company)</td><td>At least <b>1/3</b> of the board. At least <b>1/2</b> if the chairperson is an executive or a promoter</td></tr>
+    <tr><td>Audit committee</td><td>At least 3 members, <b>2/3 independent</b>, <b>chaired by an independent director</b>, all financially literate, at least one with accounting/finance expertise</td></tr>
+    <tr><td>Woman director</td><td>At least 1</td></tr>
+    <tr><td>Independent director tenure</td><td>Up to 2 terms of 5 years each</td></tr>
+    <tr><td>IBC default threshold</td><td><b>₹1 crore</b> (since 2020; was ₹1 lakh)</td></tr>
+    <tr><td>IBC time limit</td><td><b>180 days + 90-day extension</b>, maximum <b>330 days</b> including litigation</td></tr>
+    <tr><td>CoC vote to approve a resolution plan</td><td><b>66%</b> (by value of debt)</td></tr>
+    <tr><td>Workmen's dues in waterfall</td><td>24 months (other employees 12 months)</td></tr>
+    <tr><td>Altman Z zones</td><td>&lt; 1.81 distress · 1.81–2.99 grey · &gt; 2.99 safe</td></tr>
+    <tr><td>Z-score weights</td><td>1.2 · 1.4 · 3.3 · 0.6 · 1.0 (X₁ to X₅)</td></tr>
+    <tr><td>GE matrix score bands (1–5 scale)</td><td>High 3.67–5.00 · Medium 2.34–3.66 · Low 1.00–2.33</td></tr>
+    <tr><td>Zombie company</td><td>Interest coverage (EBIT ÷ interest) below 1× for 3 years in a row</td></tr>
+    <tr><td>Six Sigma</td><td>3.4 defects per million opportunities</td></tr>
+    <tr><td>BRSR</td><td>Top 1,000 listed companies by market cap (from FY 2022–23)</td></tr>
+  </table>
+</section>
+
+<!-- ===================== UNIT 1 ===================== -->
+<h2 class="unit" id="u1">Unit 1 · Strategic Foundations<small>Sessions 1–9 · A. Nag Ch. 1 & 4</small></h2>
+
+<section class="topic" id="strategy">
+  <h3>What is strategy? <span class="tag ppt">PPT</span><span class="tag qb">QB A1</span></h3>
+  <div class="one"><b>Strategy</b> is the deliberate direction an organisation chooses: the plans and policies that decide how it will use its resources to reach its goals.</div>
+  <p><b>Strategic management</b> means planning, choosing, carrying out and checking the right strategies to build a long-term, sustainable business. It has four parts: <b>Planning</b> (deciding today for tomorrow's goal), <b>Formulation</b> (designing the strategy), <b>Decision-making</b> (choosing between options) and <b>Evaluation</b> (checking whether it works).</p>
+  <div class="box eg"><b class="t">Example: Haldiram's</b>A small sweets shop in Bikaner (1937) became a company with more than ₹12,800 crore of revenue that sells in over 80 countries. It did this through <i>deliberate</i> choices about which cities to build factories in (Kolkata, Jaipur, Nagpur), not only through hard work. Hard work is effort; strategy is direction.</div>
+  <h4>Goal vs Objective vs Strategy vs Tactic</h4>
+  <table>
+    <tr><th>Goal</th><th>Objective</th><th>Strategy</th><th>Tactic</th></tr>
+    <tr><td>What you want, long-term and broad</td><td>A specific, measurable target</td><td>How you will get it (the big choice)</td><td>A small, quick move on the ground</td></tr>
+    <tr><td>Become a big momo chain</td><td>100 plates/day in 3 months</td><td>Be the go-to campus momo stall</td><td>Free chutney for the first 20 customers today</td></tr>
+  </table>
+  <div class="box key"><b class="t">Business growth strategy (QB A1)</b>A plan to increase sales, market share, assets or the number of markets served. <b>Why companies grow:</b> economies of scale (lower cost per unit), more market power, survival against rivals, attracting talent and investors, spreading risk across products and markets, and meeting what shareholders expect. <i>(QB A15 asks for any three.)</i></div>
+</section>
+
+<section class="topic" id="blocks">
+  <h3>The 9 building blocks: mission to tactic <span class="tag ppt">PPT</span><span class="tag hot">MCQ favourite</span></h3>
+  <p>Think of these as a ladder. Everything below the mission must trace back up to it.</p>
+  <table>
+    <tr><th>Block</th><th>Simple meaning</th><th>Key feature</th><th>Bonsho's Momos example</th></tr>
+    <tr><td><b>Mission</b></td><td>Why the business exists</td><td>Broad, stable, rarely changes</td><td>Fresh, hygienic, affordable momos for every student</td></tr>
+    <tr><td><b>Goal</b></td><td>What it wants to achieve over the long term</td><td>Medium to long term, semi-broad</td><td>Grow into a small chain across the city</td></tr>
+    <tr><td><b>Objective</b></td><td>A specific target for now</td><td>Measurable, changes often</td><td>100 plates/day within 3 months</td></tr>
+    <tr><td><b>Strategy</b></td><td>The big choice of how to win</td><td>Hard to reverse</td><td>Become the go-to campus momo stall</td></tr>
+    <tr><td><b>Policy</b></td><td>A <i>standing guideline</i> for decisions: a boundary, not a script</td><td>Lasts indefinitely</td><td>"Only fresh vegetables, never leftovers from yesterday"</td></tr>
+    <tr><td><b>Program</b></td><td>A <i>time-bound</i> set of activities for one goal</td><td>Has a start and an end</td><td>"Friday Combo Week": 6 plates for the price of 5 for 8 weeks</td></tr>
+    <tr><td><b>Procedure</b></td><td>The exact steps, in the same order every time</td><td>Repeats identically</td><td>Wash hands → steam 8 min → plate → chutney → serve</td></tr>
+    <tr><td><b>Budget</b></td><td>A plan <i>expressed in numbers</i></td><td>Forces trade-offs</td><td>₹10,000/month, tracked weekly</td></tr>
+    <tr><td><b>Tactic</b></td><td>A short-term, quick move for an immediate advantage</td><td>Often decided in the moment</td><td>Free chutney to the next 20 customers on a slow Tuesday</td></tr>
+  </table>
+  <div class="box eg"><b class="t">Amul and mission</b>Amul (1946, Anand) had one mission: <i>fair, remunerative returns for dairy farmers</i>. It has not changed for decades, while its objectives, budgets and products changed many times.</div>
+  <div class="box tip"><b class="t">Spot the term (asked in quizzes)</b>
+    "All complaints resolved within 24 hours" → <b>Policy</b> · "3-day flash sale for fest week" → <b>Program</b> · "New staff shadow a senior for 3 shifts" → <b>Procedure</b> · "Quality education for every child in India" → <b>Mission</b> · "₹5 lakh for new equipment this year" → <b>Budget</b> · "Double our customers by next December" → <b>Objective</b> · "One-day discount announced this morning" → <b>Tactic</b>.<br>
+    Quiz 4: "No leftover ingredients from the previous day" → <b>Policy</b>; "8-week Friday Combo Week" → <b>Program</b>.</div>
+  <div class="box warn"><b class="t">Common mistakes founders make</b>An inspiring mission that never becomes a real objective or budget · rules with no mission behind them · tactics that quietly contradict the mission. Also: businesses that skip writing policies don't fail at once. They fail quietly, through inconsistency, the moment they grow. This is why every Haldiram's outlet tastes the same.</div>
+  <p class="muted">Classroom link: the Stanford Prison Experiment (1971) showed that power plus a role plus vague rules leads to abuse. Clear policies, programs and procedures give people role clarity.</p>
+</section>
+
+<section class="topic" id="policy-vs-strategy">
+  <h3>Policy vs Strategy <span class="tag syl">Syllabus</span><span class="tag ppt">PPT</span></h3>
+  <table>
+    <tr><th>Policy</th><th>Strategy</th></tr>
+    <tr><td>A standing guideline for <b>routine, repeated</b> decisions</td><td>A <b>big, hard-to-reverse</b> choice about where and how to compete</td></tr>
+    <tr><td>Guides thinking ("what is allowed?")</td><td>Guides action ("what will we do to win?")</td></tr>
+    <tr><td>Stays the same for a long time</td><td>Changes as the environment and competition change</td></tr>
+    <tr><td>Applies at all levels, used daily</td><td>Made mostly by top management</td></tr>
+    <tr><td>Internal focus</td><td>Looks at the environment and competitors</td></tr>
+    <tr><td>Titan: purity checks on every piece of jewellery</td><td>Titan: entering the jewellery business with Tanishq</td></tr>
+  </table>
+</section>
+
+<section class="topic" id="principles">
+  <h3>The 10 principles of strategy <span class="tag ppt">PPT</span></h3>
+  <div class="cols">
+  <ol>
+    <li><b>About the future</b>: decided today, plays out over years</li>
+    <li><b>Needs trade-offs</b>: you can't be everything to everyone</li>
+    <li><b>Must fit the environment</b></li>
+    <li><b>Must fit your capabilities</b>: ambition without resources is only a wish</li>
+    <li><b>Aims for lasting advantage</b>, not one good quarter</li>
+  </ol>
+  <ol start="6">
+    <li><b>Top sets it, everyone implements it</b> (buy-in at every level)</li>
+    <li><b>Always involves risk</b></li>
+    <li><b>Must stay flexible</b></li>
+    <li><b>Only as good as its execution</b></li>
+    <li><b>Needs continuous evaluation</b></li>
+  </ol>
+  </div>
+  <div class="box eg"><b class="t">Two dhabas (trade-offs)</b>One dhaba sells everything (North Indian, South Indian, Chinese, pizza). The other sells only the best butter chicken on the highway. Truckers remember the butter chicken place. "Every yes is also a no." If a firm tries to be all things to all customers, it gets <b>strategic compromise, loss of focus and margin erosion</b> (Quiz 1).</div>
+  <div class="box eg"><b class="t">Titan / Tanishq (execution)</b>Entering jewellery was risky. Years of disciplined execution (purity certification, transparent pricing, trained staff) made it work. "The plan is the easy 10%; execution is the other 90%."</div>
+</section>
+
+<section class="topic" id="smmodel">
+  <h3>The Strategic Management Model (4 stages) <span class="tag ppt">PPT</span></h3>
+  <div class="flow">
+    <div class="s"><b>1. Environmental scanning</b>Look outward and inward</div><div class="ar">→</div>
+    <div class="s"><b>2. Formulation</b>Design the strategy, weigh trade-offs</div><div class="ar">→</div>
+    <div class="s"><b>3. Implementation</b>Policies, programs, procedures and budgets come alive</div><div class="ar">→</div>
+    <div class="s"><b>4. Evaluation & control</b>Is it working? Adjust</div>
+  </div>
+  <p>It is a <b>cycle, not a straight line</b>. Evaluation often sends you back to scanning.</p>
+  <div class="box eg"><b class="t">Priya adds delivery</b>Scan: rain reduces walk-ins and friends ask for delivery → Formulate: test with only 2 hostels → Implement: buy a delivery bag and run it for 2 weeks → Evaluate: track weekly orders and expand only once it is clearly working.</div>
+  <h4>P-O-L-C framework <span class="tag syl">Syllabus only</span></h4>
+  <p>The four functions of management:</p>
+  <ul>
+    <li><b>P</b>lanning: set objectives and choose a strategy (mission, vision, goals)</li>
+    <li><b>O</b>rganizing: build the structure, assign jobs, give out resources</li>
+    <li><b>L</b>eading: motivate, communicate, and show the way through culture and leadership</li>
+    <li><b>C</b>ontrolling: measure performance against plans and correct course</li>
+  </ul>
+  <p class="muted">Link: P = formulation, O + L = implementation, C = evaluation and control.</p>
+</section>
+
+<section class="topic" id="levels">
+  <h3>Levels of strategy: Corporate, SBU, Functional <span class="tag ppt">PPT</span><span class="tag hot">High chance</span></h3>
+  <table>
+    <tr><th></th><th>Corporate</th><th>SBU / Business</th><th>Functional</th></tr>
+    <tr><td>Question</td><td>Which businesses should we be in at all?</td><td>How do we win inside one business?</td><td>How does each department support that win?</td></tr>
+    <tr><td>Who decides</td><td>Top leadership / board</td><td>Business-unit head</td><td>Department heads (marketing, finance, operations, HR)</td></tr>
+    <tr><td>Tata example</td><td>Tata Group chooses to be in steel, cars, IT, watches</td><td>Titan competes on trust against family jewellers</td><td>Titan marketing picks festival campaigns</td></tr>
+    <tr><td>Reliance example</td><td>Enter telecom (Jio, 2016)</td><td>Jio's very low data prices</td><td>Building the 4G network, distributing SIMs</td></tr>
+    <tr><td>Cost of a mistake</td><td>Highest, very hard to undo</td><td>Medium</td><td>Lowest</td></tr>
+  </table>
+  <p><b>SBU</b> = Strategic Business Unit: one distinct business inside a larger group, competing in its own market.</p>
+  <div class="box tip"><b class="t">Quick classify</b>"Exiting furniture to focus on electronics" → Corporate · "Same-day delivery to beat rivals" → SBU · "HR redesigns new-hire training" → Functional · "Shutting our least profitable business unit" → Corporate · "Budget and premium versions of our product" → SBU.</div>
+  <p class="muted">Getting the level wrong is costly: treat a corporate question as a detail and you waste years; treat a functional question as a crisis and you waste leaders' attention.</p>
+</section>
+
+<section class="topic" id="scanning">
+  <h3>Environmental scanning & forecasting <span class="tag ppt">PPT</span></h3>
+  <div class="one"><b>Environmental scanning</b> is the habit of watching for signs of change (customers, competitors, technology, the wider world) before those changes force your hand.</div>
+  <table>
+    <tr><th>Outward scanning</th><th>Inward scanning</th></tr>
+    <tr><td>What are customers, competitors and technology doing?</td><td>What can we really afford, staff and support well?</td></tr>
+    <tr><td>Nokia should have watched Android rise</td><td>Nokia should have admitted its Symbian software was falling behind</td></tr>
+  </table>
+  <div class="box eg"><b class="t">Nokia</b>Around 2009 Nokia had about 60% of India's mobile market. It stuck with its old software while touchscreens and Android took over. Its share collapsed and the handset business was sold. The signals were visible for years; the failure was not acting on them.</div>
+  <p><b>Forecasting</b> turns scanned signals into a reasoned guess about the future. Three simple methods:</p>
+  <ol>
+    <li><b>Trend extrapolation</b>: assume a long-running pattern continues</li>
+    <li><b>Expert judgment</b>: ask people who know the field (e.g. the Delphi method)</li>
+    <li><b>Scenario thinking / scenario building</b>: sketch a best case, a worst case and a most-likely case, and plan for more than one</li>
+  </ol>
+  <div class="box key"><b class="t">Break-even (from the momo forecast)</b>Break-even volume = Fixed cost ÷ Contribution per unit. Momos: ₹30,000 fixed cost ÷ ₹48 per plate (₹80 price − 40% food cost) = <b>625 plates/month ≈ 21 plates/day</b>.</div>
+</section>
+
+<section class="topic" id="pestel">
+  <h3>PESTEL analysis <span class="tag ppt">PPT</span><span class="tag syl">Syllabus</span></h3>
+  <div class="one">PESTEL scans the <b>macro (big-picture) external environment</b>. You cannot control these forces; you can only adapt to them.</div>
+  <table>
+    <tr><th>Factor</th><th>What it covers</th><th>Indian example</th></tr>
+    <tr><td><b>P</b>olitical</td><td>Government policy, stability, trade, tax policy</td><td>Make in India, PLI schemes</td></tr>
+    <tr><td><b>E</b>conomic</td><td><b>Interest rates, inflation, exchange rates, GDP growth</b>, unemployment</td><td>Demonetisation (2016)</td></tr>
+    <tr><td><b>S</b>ocial</td><td>Demographics, lifestyle, culture, attitudes</td><td>Young population; health trend helped Patanjali</td></tr>
+    <tr><td><b>T</b>echnological</td><td>New technology, automation, AI, digital</td><td>UPI; smartphones killed Nokia's model</td></tr>
+    <tr><td><b>E</b>nvironmental</td><td>Climate, weather, pollution, sustainability</td><td>Groundwater stress; EV push</td></tr>
+    <tr><td><b>L</b>egal</td><td>Laws and regulations</td><td>GST (2017), IBC (2016), Companies Act 2013</td></tr>
+  </table>
+  <p><b>Bonus:</b> some add a second E for <b>Ethical</b> (fair trade, child labour, CSR).</p>
+  <div class="box key"><b class="t">Key takeaways (Quiz 1)</b>PESTEL factors follow a <b>domino effect</b>: one shift triggers others. Managers <b>adapt, they don't control</b>.</div>
+  <p><b>Pros:</b> simple, gives a wide view, spots threats and opportunities early. <b>Cons:</b> easy to oversimplify, or to collect too much data ("analysis paralysis"); it doesn't look inside the firm, so use it together with SWOT. Review it at least every 3 years.</p>
+</section>
+
+<section class="topic" id="five">
+  <h3>Porter's Five Forces <span class="tag ppt">PPT</span><span class="tag hot">High chance</span></h3>
+  <div class="one">Five pressures that together decide how much profit any firm in an industry gets to keep. If the forces are weak, the industry is attractive. If they are strong, profits get squeezed.</div>
+  <table>
+    <tr><th>Force</th><th>The force is HIGH when…</th></tr>
+    <tr><td><b>1. Threat of new entrants</b></td><td>Entry barriers are low: little capital needed, low switching costs, easy access to distribution, weak brand loyalty, few regulations</td></tr>
+    <tr><td><b>2. Bargaining power of buyers</b></td><td>Buyers can switch easily (<b>low switching costs</b>), buy in bulk, products are standard, prices are easy to compare. <b>High switching costs lower buyer power.</b></td></tr>
+    <tr><td><b>3. Bargaining power of suppliers</b></td><td>There are <b>few suppliers (high concentration)</b>, the input is unique, switching supplier is costly</td></tr>
+    <tr><td><b>4. Threat of substitutes</b></td><td>A different product meets the same need cheaply. This force is <b>the one most often missed</b>.</td></tr>
+    <tr><td><b>5. Rivalry among existing firms</b></td><td>There are many equal competitors, growth is slow, fixed costs are high, exit barriers are high, price wars happen</td></tr>
+  </table>
+  <div class="box eg"><b class="t">Patanjali in Indian FMCG</b>For decades HUL looked safe. Patanjali entered with an Ayurvedic, "swadeshi" position and grew fast. New entrants: <b>High</b> (Patanjali proved the door was open) · Buyer power: <b>High</b> (Indian shoppers switch on price and trust) · Rivalry: <b>High</b> (the giants fought back with prices and ads).</div>
+  <div class="box eg"><b class="t">Momo cart</b>New entrants High (another cart can open tomorrow) · Substitutes High (hostel food, other snacks) · Supplier power Low (vegetables from many sellers).</div>
+  <div class="box tip"><b class="t">Why it matters</b>In an industry with weak forces, even average execution earns money. In one with strong forces, even brilliant execution struggles. Your weakest force shows where to build your defence first.</div>
+</section>
+
+<section class="topic" id="swot">
+  <h3>SWOT & industry analysis <span class="tag ppt">PPT</span><span class="tag syl">Syllabus</span></h3>
+  <div class="m2">
+    <div></div><div class="ax">Helpful</div><div class="ax">Harmful</div>
+    <div class="ax">Internal<br>(you control)</div>
+    <div class="c g1"><b>Strengths</b>What you're genuinely good at (must be rare or hard to copy)</div>
+    <div class="c g4"><b>Weaknesses</b>Where you're vulnerable</div>
+    <div class="ax">External<br>(outside world)</div>
+    <div class="c g2"><b>Opportunities</b>Changes outside that favour you</div>
+    <div class="c g3"><b>Threats</b>Changes outside that work against you</div>
+  </div>
+  <div class="box eg"><b class="t">Priya's SWOT</b>S: loyal regulars, reputation for fresh food · W: no backup when ingredients run out · O: a new hostel opening nearby · T: two new delivery apps entering the area.</div>
+  <p><b>Matching</b> = pair strengths with opportunities. <b>Converting</b> = turn weaknesses into strengths, or threats into opportunities (this leads to TOWS).</p>
+  <p><b>Common SWOT mistakes:</b> generic strengths every rival can also claim ("good quality") · mixing up an internal weakness with an external threat · long lists instead of the few points that matter · doing it once and never updating it.</p>
+  <p><b>Industry analysis</b> zooms out to the whole industry: its size, growth, the major players and the patterns that repeat.</p>
+  <table>
+    <tr><th>SWOT</th><th>Five Forces</th></tr>
+    <tr><td>Looks at one business</td><td>Looks at the whole industry's structure</td></tr>
+    <tr><td>Mixes internal and external factors</td><td>Only external, structural pressures</td></tr>
+    <tr><td>Quick, easy to start with</td><td>More rigorous; good for comparing industries</td></tr>
+  </table>
+</section>
+
+<section class="topic" id="valuechain">
+  <h3>Value chain & cost analysis (Porter) <span class="tag ppt">PPT</span><span class="tag hot">MCQ favourite</span></h3>
+  <div class="one">A <b>value chain</b> is every step a business takes to turn raw inputs into something a customer will pay for. Each step adds value, adds cost, or both.</div>
+  <h4>5 primary activities (learn them in this order)</h4>
+  <div class="flow">
+    <div class="s"><b>Inbound logistics</b>Receive and store raw materials</div><div class="ar">→</div>
+    <div class="s"><b>Operations</b>Turn inputs into the product</div><div class="ar">→</div>
+    <div class="s"><b>Outbound logistics</b>Deliver to customers</div><div class="ar">→</div>
+    <div class="s"><b>Marketing & sales</b>Persuade people to buy</div><div class="ar">→</div>
+    <div class="s"><b>Service</b>After-sales support</div>
+  </div>
+  <h4>4 support activities</h4>
+  <ul>
+    <li><b>Procurement</b>: buying what the business needs</li>
+    <li><b>Technology development</b>: R&D, improving how things get done</li>
+    <li><b>Human resource management</b>: recruiting, hiring, training, development, pay</li>
+    <li><b>Firm infrastructure</b>: management, finance, legal, planning, quality systems</li>
+  </ul>
+  <div class="box warn"><b class="t">MCQ trap</b>Procurement, technology development and HRM are <b>support</b> activities, not primary ones. Inbound logistics is <b>primary</b>.</div>
+  <p><b>Cost analysis</b> finds where money is spent across the chain and whether each step earns it back. A step that costs a lot but adds little value is a target for cutting. A step that costs little but adds a lot of value should be protected.</p>
+  <div class="box eg"><b class="t">Hero Cycles (Case 1)</b>In 1956 the four Munjal brothers took a ₹50,000 loan in Ludhiana. Most rivals bought parts from outside; Hero made more components in-house. That gave it control of quality and cost at more steps. By 1986 it was the world's largest bicycle maker (Guinness record).</div>
+  <div class="box mem"><b class="t">Sun Tzu, Ch. II (Waging War)</b>A long, dragged-out campaign drains resources even if you don't lose. "The skilful general forages on the enemy." A lean cost structure is a weapon, not a limitation.</div>
+</section>
+
+<section class="topic" id="competence">
+  <h3>Competencies & VRIO <span class="tag ppt">PPT</span><span class="tag syl">Syllabus</span></h3>
+  <div class="one">A <b>competence</b> is a skill or capability your organisation has built: something it <i>knows how to do</i>, not something it owns. A laptop is a resource; building fast, reliable trading software on it is a competence.</div>
+  <table>
+    <tr><th>Type</th><th>Meaning</th><th>Rare?</th><th>Bonsho's Momos</th></tr>
+    <tr><td><b>Threshold</b></td><td>The bare minimum every player needs just to compete</td><td>No</td><td>FSSAI licence, kitchen set-up, steaming equipment</td></tr>
+    <tr><td><b>Core</b></td><td>A deep, important strength used across products or markets (others may have something similar)</td><td>Yes/No</td><td>Special chilli chutney recipe and dough-folding technique</td></tr>
+    <tr><td><b>Distinctive</b></td><td>Genuinely rare, but rivals could copy it with time</td><td>Yes</td><td>Trendy Instagram branding, prime spot near college</td></tr>
+    <tr><td><b>Strategic</b></td><td>Rare, hard to copy <b>and</b> the reason customers choose you</td><td>Yes</td><td>Own blast-freezing cold chain that keeps the taste 100% fresh</td></tr>
+  </table>
+  <div class="box eg"><b class="t">Zerodha (Case: zero funding)</b>Started in 2010 in Bengaluru with no venture capital. It became one of India's largest brokers through a low-cost, technology-first platform built in-house. It won on one rare capability, not by matching every rival feature.</div>
+  <h4>VRIO: how to test whether a strength is a real advantage</h4>
+  <table>
+    <tr><th>V: Valuable?</th><th>R: Rare?</th><th>I: Inimitable (hard to copy)?</th><th>O: Organised to use it?</th></tr>
+    <tr><td>Does it give value to the customer?</td><td>Do few rivals have it?</td><td>Is it costly or slow to copy?</td><td>Is the firm ready to use it fully?</td></tr>
+  </table>
+  <p>Results: not valuable → disadvantage · valuable only → parity · valuable + rare → temporary advantage · V + R + I + O → <b>sustained competitive advantage</b>.</p>
+  <div class="box key"><b class="t">Prahalad & Hamel's 3 tests of a core competence (1990)</b>1) Opens doors to many markets · 2) Makes a real difference to what customers value · 3) Hard for rivals to copy. (Example: Honda's engines are used in cars, bikes, generators and lawnmowers.)</div>
+  <p class="muted">Assessment 3 used: Five Forces → SWOT → VRIO on the same company (Amazon's core competencies: logistics network, customer obsession and data, AWS cloud tech, Prime ecosystem).</p>
+</section>
+
+<section class="topic" id="resources">
+  <h3>The 4 types of resources <span class="tag ppt">PPT</span></h3>
+  <table>
+    <tr><th>Physical</th><th>Financial</th><th>Human</th><th>Intangible</th></tr>
+    <tr><td>Buildings, equipment, inventory, delivery fleets</td><td>Cash, credit, access to capital</td><td>People, their skills, leadership</td><td>Brand, reputation, patents, culture, data</td></tr>
+    <tr><td>Momo cart and steamer</td><td>Monthly budget, savings buffer</td><td>Bonsho and his helper</td><td>Reputation for fresh food</td></tr>
+  </table>
+  <div class="box key"><b class="t">Resource vs competence</b>Resources are what you <b>have</b>; competencies are what you can <b>do</b> with them. "500 delivery vans" and "₹10 crore in the bank" = resources. "Deliver any order within 2 hours" = competence. <i>Investors fund resources but bet on competencies.</i></div>
+  <div class="box mem"><b class="t">Sun Tzu's checklist (Ch. II)</b>Chariots and armour → physical · "a thousand ounces of silver a day" → financial · soldiers → human · reputation and morale → intangible.</div>
+</section>
+
+<!-- ===================== UNIT 2 ===================== -->
+<h2 class="unit" id="u2">Unit 2 · Strategy Formulation & Growth<small>Sessions 17–24 · A. Nag Ch. 7 · QB Units 1–2</small></h2>
+
+<section class="topic" id="grand">
+  <h3>The 4 grand strategy alternatives <span class="tag ppt">PPT</span><span class="tag syl">Syllabus: stability, expansion, change</span></h3>
+  <p>Growth is a <b>choice, not a default</b>. There are four options:</p>
+  <table>
+    <tr><th>Alternative</th><th>Meaning</th><th>When to choose it</th><th>Example</th></tr>
+    <tr><td><b>Stability</b></td><td>Keep doing what works: same products, markets and scale, <i>deliberately</i> (not "doing nothing")</td><td>Stable environment, the strategy is working, or fast growth would strain quality or culture</td><td>Regional sweet brands holding one city; Titan, Tata Tea holding dominant share</td></tr>
+    <tr><td><b>Growth / Expansion</b></td><td>Increase sales, share, assets or the number of markets</td><td>Attractive industry, strong position, money available</td><td>Reliance Jio launch, 2016</td></tr>
+    <tr><td><b>Retrenchment</b></td><td>Shrink, exit, cut costs, restructure debt. Includes turnaround, divestment and liquidation</td><td>Losing money, relevance or the ability to compete</td><td>Jet Airways cut back far too late and was grounded in April 2019</td></tr>
+    <tr><td><b>Combination</b></td><td>Different moves in different units at the same time</td><td>Large diversified groups</td><td>Tata grows TCS and Tata Motors while restructuring Tata Teleservices and Tata Steel Europe</td></tr>
+  </table>
+  <p><b>What drives the choice:</b> 1) industry attractiveness 2) competitive position 3) resources available 4) the risk appetite of leaders and the board.</p>
+  <p><b>Linking Unit 1 to Unit 2:</b> Five Forces says the industry is brutal → lean towards stability or retrenchment · SWOT shows a rare strength → lean towards growth · cash is thin → growth may not be fundable · a distinctive competence is fading → retrenchment may be healthier.</p>
+  <div class="box warn"><b class="t">Key lesson</b>Retrenchment chosen early is a strategy. Retrenchment forced late (Jet Airways) is a collapse. A business that grows into a weak position becomes bigger but more fragile.</div>
+  <p class="muted"><b>"Change strategies"</b> in the syllabus = turnaround, divestment and liquidation (covered in Units 4–5). Sun Tzu Ch. III: "If you know neither the enemy nor yourself, you will lose every battle." Choosing between growth, stability and retrenchment needs this kind of self-knowledge.</p>
+  <p class="muted">Case 2 (Microsoft, strategic change): under Satya Nadella (2014) Microsoft moved from "Windows first" to "cloud first" (Azure) and opened up to partners. Case 3 (VIP Industries, leadership retention): even a market leader in luggage must keep its people and leadership stable to keep its edge against challengers like Safari.</p>
+</section>
+
+<section class="topic" id="tows">
+  <h3>TOWS matrix <span class="tag ppt">PPT</span></h3>
+  <div class="one"><b>SWOT is the diagnosis; TOWS is the prescription.</b> TOWS (Heinz Weihrich, 1982) pairs each internal factor with each external factor to create four types of strategy.</div>
+  <div class="m2">
+    <div></div><div class="ax">Opportunities</div><div class="ax">Threats</div>
+    <div class="ax">Strengths</div>
+    <div class="c g1"><b>SO: Maxi-Maxi (Attack)</b>Use strengths to grab opportunities.<br><i>Amul used its 3.6 million-farmer supply chain to expand into ice cream, cheese and chocolate.</i></div>
+    <div class="c g2"><b>ST: Maxi-Mini (Defend)</b>Use strengths to reduce threats.<br><i>Indian IT used its talent pool to open local US/UK centres against anti-outsourcing politics.</i></div>
+    <div class="ax">Weaknesses</div>
+    <div class="c g3"><b>WO: Mini-Maxi (Fix & grow)</b>Use opportunities to fix weaknesses.<br><i>Ola used FAME-II EV subsidies to fix the high fuel cost of its petrol fleet (Ola Electric).</i></div>
+    <div class="c g4"><b>WT: Mini-Mini (Survive)</b>Reduce weaknesses and avoid threats.<br><i>Jet Airways should have sold assets, cut routes and found a partner early.</i></div>
+  </div>
+  <p>The name puts T and O first as a reminder: <b>start from outside, then look inside</b>.</p>
+  <p><b>Limitations:</b> only as good as the SWOT behind it (garbage in, garbage out) · subjective · doesn't rank strategies (use BCG or GE for that) · a static snapshot.</p>
+</section>
+
+<section class="topic" id="ansoff">
+  <h3>Ansoff Matrix (1957) <span class="tag ppt">PPT</span><span class="tag qb">QB A2, B1, C9, D7</span><span class="tag hot">Very high chance</span></h3>
+  <div class="one">Answers "<b>how should we grow?</b>" using two questions: existing or new <b>product</b>? existing or new <b>market</b>?</div>
+  <div class="m2">
+    <div></div><div class="ax">Existing products</div><div class="ax">New products</div>
+    <div class="ax">Existing markets</div>
+    <div class="c g1"><b>Market penetration</b>Sell more of the same to the same customers. <b>Lowest risk.</b><br><i>Colgate's "brush twice a day"</i></div>
+    <div class="c g2"><b>Product development</b>New product for existing customers.<br><i>Maggi oats noodles, masala variants, sauces</i></div>
+    <div class="ax">New markets</div>
+    <div class="c g3"><b>Market development</b>Same product, new market (city, country or segment).<br><i>Haldiram's going national, then abroad</i></div>
+    <div class="c g4"><b>Diversification</b>New product + new market. <b>Highest risk.</b><br><i>ITC: cigarettes → hotels, foods, paperboard</i></div>
+  </div>
+  <div class="box key"><b class="t">Risk order (least to most risky)</b>Market penetration → Market development → Product development → Diversification. <i>(Some books swap the middle two; say "development strategies carry medium risk".)</i></div>
+  <div class="box mem"><b class="t">Sun Tzu, Ch. X (Terrain)</b>Penetration = fighting on home ground. Diversification = marching into terrain you've never seen.</div>
+  <div class="box tip"><b class="t">Practice classifying (QB D7)</b>Amul's new ice-cream flavour for existing customers → <b>Product development</b> · IndiGo flying its aircraft on new international routes → <b>Market development</b> · a steel company buys a hotel chain → <b>Unrelated diversification</b> · a soap maker doubles advertising in its existing states → <b>Market penetration</b> · a Bengaluru food app launches in Sri Lanka → <b>Market development</b> · beverages exported to Southeast Asia → <b>Market development</b>.</div>
+  <div class="box warn"><b class="t">Common mistake</b>Jumping to diversification too soon is often a way to escape problems in the core business. Fix the core first.</div>
+</section>
+
+<section class="topic" id="diversification">
+  <h3>Diversification: related vs unrelated <span class="tag ppt">PPT</span><span class="tag qb">QB A10, A11, B7, C9b</span></h3>
+  <table>
+    <tr><th></th><th>Related (concentric)</th><th>Unrelated (conglomerate)</th></tr>
+    <tr><td>Link to the old business</td><td>Shares something real: customers, distribution, brand, technology or raw material</td><td>Shares only ownership and money</td></tr>
+    <tr><td>Synergy</td><td>Yes</td><td>Little or none</td></tr>
+    <tr><td>Risk</td><td>Lower</td><td>Higher, but spreads risk across industries</td></tr>
+    <tr><td>Examples</td><td>ITC into paperboard (cigarette packs need paper); Nike from running shoes to apparel; Patanjali across FMCG</td><td>Virgin: music → airlines → gyms; Reliance: petrochemicals → telecom; a steel company buying hotels</td></tr>
+  </table>
+  <div class="box eg"><b class="t">ITC's journey</b>1910 Imperial Tobacco → 1970s–90s regulatory pressure on tobacco → hotels and paperboard (related) → 2000s FMCG (Aashirvaad, Sunfeast, Bingo, Fiama). The FMCG synergy wasn't the product; it was <b>ITC's distribution reach plus cigarette cash</b> funding years of FMCG losses. ITC Hotels was demerged in 2025.</div>
+  <p><b>Why diversification fails:</b> no real synergy (just the founder's interest) · underestimating how different the new industry is · starving the old or the new business of resources · no patience.</p>
+  <p><b>Why it is the riskiest (QB C9b):</b> you have neither a known product nor known customers to fall back on. You need new skills, new channels and new competitors to learn about.</p>
+  <p><b>Conditions that help it succeed:</b> 1) real synergy with core competencies 2) a strong, cash-generating core to fund it 3) patience and enough resources 4) management that knows the new industry, or buys that knowledge (an acquisition or a JV).</p>
+  <div class="box warn"><b class="t">Diworsification (Peter Lynch, 1989)</b>Diversifying into so many unrelated businesses that the company gets worse. Signs: no link to the core, falling returns, a share price below the sum of the parts. Example: LEGO's theme parks, clothes and TV shows.</div>
+</section>
+
+<section class="topic" id="integration">
+  <h3>Vertical & horizontal integration <span class="tag qb">QB A12–14, B8, B9, C13</span><span class="tag ppt">Quiz 1</span></h3>
+  <div class="flow">
+    <div class="s"><b>Raw materials / suppliers</b></div><div class="ar">←<br><small>backward</small></div>
+    <div class="s"><b>YOUR FIRM</b>(manufacturing)</div><div class="ar">→<br><small>forward</small></div>
+    <div class="s"><b>Distribution / retail / customer</b></div>
+  </div>
+  <table>
+    <tr><th>Type</th><th>Meaning</th><th>Indian examples</th><th>Benefits</th></tr>
+    <tr><td><b>Backward vertical</b></td><td>Take control of your <b>suppliers</b> or inputs (move up the chain)</td><td>Reliance (textiles → polyester → petrochemicals → refinery); Tata Steel's own iron-ore mines; Hero Cycles making its own parts</td><td>Secure supply, lower input cost, quality control, less supplier power</td></tr>
+    <tr><td><b>Forward vertical</b></td><td>Take control of <b>distribution or retail</b> (move towards the customer)</td><td>Titan/Tanishq's own stores; Raymond shops; Amul parlours; Bata stores</td><td>Control of customer experience, capture the retailer's margin, direct customer data</td></tr>
+    <tr><td><b>Horizontal</b></td><td>Combine with or buy a <b>competitor at the same stage</b></td><td>Vodafone + Idea (2018); Zomato buying Uber Eats India (2020); HDFC Bank + HDFC Ltd</td><td>Bigger market share, economies of scale, fewer rivals</td></tr>
+  </table>
+  <table>
+    <tr><th>Horizontal integration</th><th>Vertical integration</th></tr>
+    <tr><td>Same stage of the value chain (a competitor)</td><td>A different stage (a supplier or distributor)</td></tr>
+    <tr><td>Goal: market share and scale</td><td>Goal: control of supply or distribution, and cost</td></tr>
+    <tr><td>Risk: competition law (CCI)</td><td>Risk: rigidity, heavy capital</td></tr>
+  </table>
+  <p><b>Risks of integrating too far (QB C13b):</b> 1) heavy capital tied up 2) less flexibility, so you are locked in when technology changes 3) you must manage businesses you don't understand well 4) an in-house supplier gets lazy with no competition 5) one problem spreads down the whole chain 6) competition-law problems (horizontal) or culture clashes.</p>
+</section>
+
+<section class="topic" id="organic">
+  <h3>Organic vs inorganic growth + market entry modes <span class="tag qb">QB A8, A17, B11, B12</span></h3>
+  <p><b>Organic growth</b> = growing from your own resources: new stores, new products, more sales. Indian examples: Haldiram's, Zerodha, DMart, Asian Paints.<br>
+  <b>Inorganic growth</b> = growing by buying or combining with others: mergers, acquisitions, joint ventures, strategic alliances, takeovers.</p>
+  <table>
+    <tr><th>Dimension</th><th>Organic</th><th>Inorganic</th></tr>
+    <tr><td>Speed</td><td>Slow</td><td>Fast: you buy ready capacity, customers and brands</td></tr>
+    <tr><td>Cost</td><td>Spread over time; usually cheaper</td><td>Large upfront payment (often a premium)</td></tr>
+    <tr><td>Risk</td><td>Lower: you know what you're building</td><td>Higher: overpaying, integration problems, culture clash</td></tr>
+    <tr><td>Control</td><td>Full control, one culture</td><td>Shared (JV) or diluted; two cultures to merge</td></tr>
+  </table>
+  <h4>Routes to enter a foreign market (QB B12)</h4>
+  <ol>
+    <li><b>Exporting</b> (direct or through agents): lowest risk and cost, but least control. <i>Haldiram's exports to diaspora markets.</i></li>
+    <li><b>Licensing / franchising</b>: let a local firm use your brand or technology for a fee. Low investment, but less control over quality.</li>
+    <li><b>Joint venture</b> with a local partner: shares risk and brings local knowledge, but control and trust can become issues.</li>
+    <li><b>Acquisition</b> of a local company: fast entry with a ready brand, but expensive and risky. <i>Tata Tea bought Tetley (2000); Tata Motors bought JLR (2008).</i></li>
+    <li><b>Wholly owned subsidiary / greenfield</b>: build your own operation. Full control, highest cost and risk. <i>TCS and Infosys offices abroad.</i></li>
+  </ol>
+</section>
+
+<section class="topic" id="generic">
+  <h3>Porter's generic strategies <span class="tag syl">Syllabus only</span></h3>
+  <div class="one">Porter said a firm can beat rivals in one of three basic ways, based on <b>what it competes on</b> (low cost or uniqueness) and <b>how wide its target</b> is (broad or narrow).</div>
+  <div class="m2">
+    <div></div><div class="ax">Lower cost</div><div class="ax">Differentiation</div>
+    <div class="ax">Broad target</div>
+    <div class="c g1"><b>Cost leadership</b>Lowest cost in the industry; sell at average or lower prices.<br><i>DMart, IndiGo, Jio</i></div>
+    <div class="c g2"><b>Differentiation</b>Unique product that customers pay more for.<br><i>Titan/Tanishq, Apple, Royal Enfield</i></div>
+    <div class="ax">Narrow target</div>
+    <div class="c g3"><b>Cost focus</b>Low cost for a small segment.<br><i>Bonsho's cheap momos for students</i></div>
+    <div class="c g4"><b>Differentiation focus</b>Unique product for a niche.<br><i>Sabyasachi bridal wear, Paper Boat drinks</i></div>
+  </div>
+  <div class="box warn"><b class="t">"Stuck in the middle"</b>A firm that tries to be both cheapest and most unique, for everyone, usually wins neither. This is the "dhaba that does everything".</div>
+  <p class="muted"><b>Blue Ocean Strategy</b> (Kim & Mauborgne): instead of fighting in a crowded "red ocean", create a new, uncontested market where competition doesn't matter yet. Examples: Zerodha's discount broking, Cirque du Soleil.</p>
+</section>
+
+<section class="topic" id="leader">
+  <h3>Market leader, challenger, follower, nicher <span class="tag syl">Syllabus only</span></h3>
+  <table>
+    <tr><th>Position</th><th>Who</th><th>Strategy</th><th>Example</th></tr>
+    <tr><td><b>Leader</b></td><td>Largest market share</td><td>1) Grow the total market (new users, more usage) 2) Defend share: position, flank, pre-emptive, counter-offensive, mobile and contraction defences 3) Grow share carefully</td><td>Maruti Suzuki, Asian Paints, Amul</td></tr>
+    <tr><td><b>Challenger</b></td><td>2nd or 3rd, attacks the leader</td><td>Attack: frontal (head-on), flank (weak spot), encirclement (many fronts), bypass (new area), guerrilla (small, repeated attacks)</td><td>Jio attacking Airtel; Pepsi vs Coke; Hyundai vs Maruti</td></tr>
+    <tr><td><b>Follower</b></td><td>Copies rather than attacks</td><td>Cloner, imitator or adapter: low R&D cost, follows the leader's lead</td><td>Many local FMCG brands; Intex/Lava phones</td></tr>
+    <tr><td><b>Nicher</b></td><td>Serves a small, specialised segment</td><td>Specialise by customer, region or product; avoid big rivals</td><td>Bonsho's student momos; Bikaji in ethnic snacks</td></tr>
+  </table>
+  <p class="muted">Sun Tzu links: Ch. IV (Tactical dispositions): first make yourself invincible, then wait for the enemy's weakness → leader defence. Ch. VI (Weak points and strong): attack where the enemy is weak → challenger flank attack.</p>
+</section>
+
+<!-- ===================== UNIT 3 ===================== -->
+<h2 class="unit" id="u3">Inorganic Growth: M&A, Takeovers, JVs<small>QB Unit 3 · A16–A22, B13–B18 · syllabus Unit 3</small></h2>
+<p class="muted">These topics are in the question bank and the syllabus but had little slide time. The question bank shows they <b>will</b> be tested.</p>
+
+<section class="topic" id="ma">
+  <h3>Mergers, acquisitions, takeovers <span class="tag qb">QB</span><span class="tag syl">Syllabus</span></h3>
+  <table>
+    <tr><th>Merger</th><th>Acquisition</th></tr>
+    <tr><td>Two companies <b>combine into one</b>, usually by mutual agreement (A + B = AB or C)</td><td>One company <b>buys control</b> (usually &gt;50% of shares) of another</td></tr>
+    <tr><td>Usually firms of similar size; shareholders swap shares</td><td>The buyer is usually bigger; the target may stay as a subsidiary</td></tr>
+    <tr><td>Both identities may merge or a new name forms</td><td>The buyer stays in control</td></tr>
+    <tr><td>HDFC Ltd + HDFC Bank (2023); Vodafone + Idea (2018)</td><td>Tata Steel → Corus (2007); Walmart → Flipkart (2018); Hindalco → Novelis</td></tr>
+  </table>
+  <table>
+    <tr><th>Friendly takeover</th><th>Hostile takeover</th></tr>
+    <tr><td>The target's board and management <b>agree</b> to the deal and recommend it to shareholders</td><td>The buyer goes <b>around management</b>, buying shares on the market or making an open offer directly to shareholders</td></tr>
+    <tr><td>Smooth integration, shared data</td><td>Resistance, defences like the poison pill</td></tr>
+    <tr><td>Walmart–Flipkart</td><td><b>L&T – Mindtree (2019)</b>, India's best-known hostile takeover</td></tr>
+  </table>
+  <h4>Why acquire instead of building it yourself? (QB B14)</h4>
+  <ul>
+    <li><b>Speed</b>: get capacity, customers and markets at once</li>
+    <li><b>Access to a brand, technology or talent</b> that would take years to build (Tata–JLR got luxury brands)</li>
+    <li><b>Remove a competitor</b> and gain market share and pricing power</li>
+    <li><b>Beat entry barriers</b>: licences, distribution, regulatory approvals</li>
+    <li><b>Synergies</b>: lower costs, cross-selling</li>
+    <li>Diversify risk, tax benefits, or buy undervalued assets (e.g. through IBC: Tata Steel–Bhushan)</li>
+  </ul>
+  <h4>Due diligence (QB B17)</h4>
+  <p>A detailed check of the target before buying, to confirm what you are really getting and at what price. The buyer looks at:</p>
+  <ul>
+    <li><b>Financial</b>: true earnings, quality of profits, hidden debts</li>
+    <li><b>Legal</b>: lawsuits, contracts, licences, IP ownership</li>
+    <li><b>Tax</b>: pending tax claims</li>
+    <li><b>Operational / commercial</b>: plants, customers, market position</li>
+    <li><b>HR and culture</b>: key people, unions, culture fit</li>
+    <li><b>Environmental and IT</b> risks</li>
+  </ul>
+  <p>Its purpose is to find hidden liabilities, check that the promised synergies are real, set the right price, and decide whether to walk away. Poor due diligence leads to the "winner's curse" (overpaying).</p>
+</section>
+
+<section class="topic" id="synergy">
+  <h3>Synergy & why acquisitions destroy value <span class="tag qb">QB A18, A21, B13, B18</span></h3>
+  <div class="one"><b>Synergy</b> = the combined firm is worth more than the two firms separately: <b>2 + 2 = 5</b>.</div>
+  <table>
+    <tr><th>Type</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><b>Revenue synergy</b></td><td>Sell more together: cross-selling, a bigger network</td><td>HDFC Bank selling home loans to its bank customers after the merger</td></tr>
+    <tr><td><b>Cost (operating) synergy</b></td><td>Lower costs: economies of scale, removing duplicate offices and staff, shared purchasing</td><td>Vodafone–Idea merging towers and networks</td></tr>
+    <tr><td><b>Financial synergy</b></td><td>Lower cost of borrowing, better cash use, tax benefits</td><td>A cash-rich buyer funds a cash-hungry target</td></tr>
+    <tr><td><b>Managerial synergy</b></td><td>Better management skills transferred to the target</td><td>Tata's management at Bhushan Steel</td></tr>
+  </table>
+  <h4>Why most acquisitions destroy value for the buyer (QB A21, B18)</h4>
+  <ol>
+    <li><b>Overpaying</b> (winner's curse): bidding wars and too much premium. <i>Tata Steel–Corus (2007) was bought at the market top, followed by the 2008 crash.</i></li>
+    <li><b>Synergies overestimated</b>: on paper but not in reality</li>
+    <li><b>Poor integration and culture clash</b> (AOL–Time Warner)</li>
+    <li><b>Weak due diligence</b>: hidden problems found later</li>
+    <li><b>Key talent leaves</b> after the deal</li>
+    <li><b>Too much debt</b> taken on to fund the deal</li>
+    <li><b>Management hubris</b> / empire building (the agency problem)</li>
+  </ol>
+  <p class="muted">The target's shareholders usually win because they get the premium. The buyer's shareholders often lose.</p>
+</section>
+
+<section class="topic" id="jv">
+  <h3>Joint ventures & strategic alliances <span class="tag qb">QB A19, A20, B15, B16</span></h3>
+  <p><b>Joint venture (JV)</b>: two or more firms create a <b>new, separate company</b> that they jointly own, sharing investment, control, risk and profit.<br>
+  <b>Strategic alliance</b>: a <b>cooperation agreement</b> to work together towards a goal, usually <b>without forming a new company</b> and often without equity.</p>
+  <table>
+    <tr><th></th><th>Joint venture</th><th>Strategic alliance</th></tr>
+    <tr><td>New legal entity?</td><td>Yes</td><td>No (a contract)</td></tr>
+    <tr><td>Equity / investment</td><td>Shared ownership</td><td>Usually none or small</td></tr>
+    <tr><td>Commitment</td><td>High, long-term</td><td>Flexible, easier to exit</td></tr>
+    <tr><td>Indian examples</td><td>Tata Starbucks (50:50); Maruti Suzuki (began as a Govt of India + Suzuki JV); Hero Honda (1984–2011); Vistara (Tata + Singapore Airlines)</td><td>Air India in Star Alliance (code-sharing); Swiggy–HDFC Bank co-branded card; Jio–Meta (WhatsApp shopping)</td></tr>
+  </table>
+  <h4>Why JVs fail (QB B16, C1c)</h4>
+  <ol>
+    <li><b>Different goals</b>: partners want different things over time. <i>Hero Honda: Honda restricted exports, Hero wanted to grow globally, so they split in 2011.</i></li>
+    <li><b>Control disputes</b>: who decides?</li>
+    <li><b>Culture clash</b>: different working styles and countries</li>
+    <li><b>Unequal contribution or trust problems</b>: fear the partner will steal technology</li>
+    <li><b>Unclear exit terms</b>. <i>Tata–DoCoMo: a dispute over the exit price ended up in court (also one reason given for Mistry's removal).</i></li>
+  </ol>
+</section>
+
+<!-- ===================== PORTFOLIO ===================== -->
+<h2 class="unit" id="u-port">Portfolio Planning Tools<small>Sessions 21–22 · syllabus Unit 3 · QB A3, A4, A6, B2, B5</small></h2>
+
+<section class="topic" id="bcg">
+  <h3>BCG Growth-Share Matrix (1970) <span class="tag ppt">PPT</span><span class="tag hot">Very high chance</span></h3>
+  <div class="one">It plots each business unit on two axes: <b>market growth rate</b> (Y axis: how fast the market is growing) and <b>relative market share</b> (X axis: your share ÷ the share of the largest competitor).</div>
+  <div class="m2">
+    <div></div><div class="ax">High relative share</div><div class="ax">Low relative share</div>
+    <div class="ax">High market growth</div>
+    <div class="c g1"><b>⭐ Star</b>High growth, high share. Uses a lot of cash and earns a lot. <b>Invest</b> to keep the lead; it becomes a cash cow when the market matures.</div>
+    <div class="c g3"><b>❓ Question mark</b>High growth, low share. Needs cash and is uncertain. <b>Invest selectively</b> in the best few; divest the rest.</div>
+    <div class="ax">Low market growth</div>
+    <div class="c g2"><b>🐄 Cash cow</b>Low growth, high share. Generates more cash than it needs. <b>Milk / harvest</b> it to fund stars and question marks; invest only to maintain it.</div>
+    <div class="c g4"><b>🐕 Dog</b>Low growth, low share. Weak cash. <b>Divest or close</b>; these are the first cuts in a turnaround.</div>
+  </div>
+  <div class="formula">Relative Market Share = Your market share ÷ Market share of the LARGEST competitor
+e.g. 15% ÷ 45% = 0.33×  (below 1 = low share)
+If you ARE the leader: compare with the next biggest rival, e.g. 30% ÷ 12% = 2.5× (high)
+Dividing line usually 1.0×; market growth usually 10% per year</div>
+  <div class="box eg"><b class="t">ITC mapped</b>Cigarettes → <b>Cash cow</b> (mature market, dominant share, funds everything) · FMCG → <b>Question mark moving to Star</b> · Hotels → <b>Question mark</b> (cyclical, capital-heavy). Bajaj's scooters by 2009 → <b>Dog</b>.</div>
+  <div class="box key"><b class="t">In a turnaround, read BCG as a cash map</b>Cows fund stars; dogs release cash when they are sold.</div>
+  <p><b>Limitations:</b> uses only two variables · market share isn't the only source of profit · high growth isn't the only measure of attractiveness · the four boxes are crude · it ignores synergies between units · "What if the cash cow isn't making a profit?"</p>
+  <p class="muted">Seminar examples: Apple: iPhone = cash cow/star, Mac = cash cow, Vision Pro = question mark · Nestlé: Maggi = cash cow · McDonald's: burgers = cash cow, McCafé = question mark · KFC: fried chicken = cash cow.</p>
+</section>
+
+<section class="topic" id="ge">
+  <h3>GE–McKinsey 9-cell Matrix <span class="tag ppt">PPT</span><span class="tag hot">Numericals come from here</span></h3>
+  <div class="one">A richer version of BCG built by GE and McKinsey in the early 1970s. It uses two <b>composite</b> axes, each built from many weighted factors: <b>Industry Attractiveness</b> and <b>Business Strength</b>.</div>
+  <div class="cols">
+    <div><b>Industry attractiveness factors</b><br>Market size, market growth, profit margins, competitive intensity, entry barriers, technology needs, regulation</div>
+    <div><b>Business strength factors</b><br>Market share, brand strength, cost position, distribution reach, technical capability, management quality</div>
+  </div>
+  <h4>How to build it (4 steps)</h4>
+  <ol>
+    <li>List the factors for each axis</li>
+    <li>Give each factor a weight; <b>the weights on each axis add up to 1.0 (100%)</b></li>
+    <li>Score each factor from 1 (poor) to 5 (excellent)</li>
+    <li>Multiply weight × score and add them up to get the position on each axis</li>
+  </ol>
+  <div class="formula">Score bands: High = 3.67–5.00 · Medium = 2.34–3.66 · Low = 1.00–2.33</div>
+  <div class="ge">
+    <div class="h"></div><div class="h">Strength HIGH</div><div class="h">Strength MEDIUM</div><div class="h">Strength LOW</div>
+    <div class="h">Attractiveness HIGH</div><div class="inv">Invest / Grow</div><div class="inv">Invest / Grow</div><div class="sel">Selective growth</div>
+    <div class="h">Attractiveness MEDIUM</div><div class="inv">Invest / Grow</div><div class="sel">Selective growth</div><div class="har">Harvest / Divest</div>
+    <div class="h">Attractiveness LOW</div><div class="sel">Selective growth</div><div class="har">Harvest / Divest</div><div class="har">Harvest / Divest</div>
+  </div>
+  <table>
+    <tr><th>SBU (class example)</th><th>Attractiveness</th><th>Strength</th><th>Prescription</th></tr>
+    <tr><td>Electric vehicles</td><td>4.6 High</td><td>2.1 Low</td><td><b>Selective investment</b>: double down or exit</td></tr>
+    <tr><td>Smartphones</td><td>3.5 Medium</td><td>4.2 High</td><td><b>Invest/Grow zone: Protect / Hold</b></td></tr>
+    <tr><td>Digital cameras</td><td>1.5 Low</td><td>1.8 Low</td><td><b>Divest</b></td></tr>
+  </table>
+  <h4>BCG vs GE–McKinsey (QB A6, B5)</h4>
+  <table>
+    <tr><th>Feature</th><th>BCG</th><th>GE–McKinsey</th></tr>
+    <tr><td>Grid</td><td>2×2 (4 cells)</td><td>3×3 (9 cells)</td></tr>
+    <tr><td>X axis</td><td>Relative market share (one number)</td><td>Business strength (many factors)</td></tr>
+    <tr><td>Y axis</td><td>Market growth rate (one number)</td><td>Industry attractiveness (many factors)</td></tr>
+    <tr><td>Levels</td><td>High / Low</td><td>High / Medium / Low</td></tr>
+    <tr><td>Focus</td><td>Cash flow balance</td><td>Investment priority</td></tr>
+    <tr><td>Strength</td><td>Simple, fast, objective</td><td>Richer, more nuanced, flexible</td></tr>
+    <tr><td>Weakness</td><td>Too crude</td><td>Subjective: weights can be gamed or biased</td></tr>
+  </table>
+  <div class="box tip"><b class="t">QB B5 verdict</b>For a diversified Indian group whose businesses are in very different industries, recommend <b>GE–McKinsey</b>. It looks at many factors (margins, regulation, brand), not just growth and share, and its medium category avoids forcing businesses into extremes. Use BCG as a quick first cash-flow screen.</div>
+</section>
+
+<section class="topic" id="hofer">
+  <h3>Hofer's matrix (product-market evolution) <span class="tag syl">Syllabus only</span></h3>
+  <p>Charles Hofer's 15-cell matrix. <b>Y axis:</b> stage of product/market evolution (Development → Growth → Shake-out → Maturity/Saturation → Decline). <b>X axis:</b> competitive position (Strong, Average, Weak). Each business is drawn as a <b>circle sized by industry size</b>, with a <b>pie slice for the firm's market share</b>.</p>
+  <p><b>Use:</b> shows where each business is in its life cycle. Strong + early stage → invest ("developing winner"). Weak + late stage → harvest or divest ("loser"). Strong + maturity → cash generator. It is better than BCG for spotting <i>future</i> winners and losers because it uses the life cycle.</p>
+</section>
+
+<!-- ===================== EXECUTION ===================== -->
+<h2 class="unit" id="u-exec">Strategy Execution & Control<small>Sessions 26–29 · syllabus Unit 4 · QB A5, A7, B3, B4, C11</small></h2>
+
+<section class="topic" id="7s">
+  <h3>McKinsey 7S framework <span class="tag ppt">PPT</span><span class="tag hot">Very high chance</span></h3>
+  <div class="one">Peters & Waterman (McKinsey, late 1970s; <i>In Search of Excellence</i>, 1982): good execution needs <b>7 connected elements working together</b>. Change one without adjusting the others and the system pulls against itself.</div>
+  <div class="ge" style="grid-template-columns:repeat(3,1fr)">
+    <div class="inv">Strategy (Hard)</div><div class="inv">Structure (Hard)</div><div class="inv">Systems (Hard)</div>
+    <div class="sel">Skills (Soft)</div><div style="background:var(--accent);color:#fff;font-weight:700">SHARED VALUES<br><small>(centre, links all)</small></div><div class="sel">Style (Soft)</div>
+    <div></div><div class="sel">Staff (Soft)</div><div></div>
+  </div>
+  <table>
+    <tr><th>Element</th><th>Meaning</th></tr>
+    <tr><td><b>Strategy</b> (hard)</td><td>The plan to build and keep an advantage</td></tr>
+    <tr><td><b>Structure</b> (hard)</td><td>The org chart, reporting lines, who decides</td></tr>
+    <tr><td><b>Systems</b> (hard)</td><td>Daily processes: IT, budgeting, quality checks, hiring, appraisals</td></tr>
+    <tr><td><b>Shared values</b> (soft, centre)</td><td>What the organisation really believes (not the wall poster)</td></tr>
+    <tr><td><b>Skills</b> (soft)</td><td>What the organisation as a whole is actually good at</td></tr>
+    <tr><td><b>Style</b> (soft)</td><td>How leaders actually behave: what they praise, tolerate and reward</td></tr>
+    <tr><td><b>Staff</b> (soft)</td><td>Who you have, their experience, and how you develop and keep them</td></tr>
+  </table>
+  <div class="box mem"><b class="t">Memory trick</b>Hard S's = <b>"3 S's on paper"</b>: Strategy, Structure, Systems. Easy to define and change. Soft S's = <b>"SSSS of people"</b>: Shared values, Skills, Style, Staff. Hard to see, often decisive.</div>
+  <div class="box key"><b class="t">Why Shared Values is in the centre (QB B4)</b>It connects to and shapes all six other elements. If values are unclear or leaders contradict them, every other S drifts out of line. Example: a company says it values "work-life balance" but promotes people who reply at midnight. <b>Style</b> drives behaviour; the value is only words on a wall.</div>
+  <div class="box eg"><b class="t">Snapdeal (failed execution)</b>Raised over $1 billion; valued at $6.5 billion (2014–15); aimed to beat Flipkart and Amazon. <b>Structure</b>: over-hiring created layers with unclear ownership · <b>Systems</b>: logistics and seller-quality checks couldn't scale · <b>Staff/culture</b>: built for hyper-growth, not discipline. By 2017 its value had fallen by more than 90%. "The strategy didn't fail on the whiteboard; it failed in execution."</div>
+  <div class="box eg"><b class="t">Infosys (good alignment)</b>All seven S's were built deliberately and early: shared values of transparency and governance, a founder style of humility, systems for training (Mysuru campus) and skilled staff.</div>
+</section>
+
+<section class="topic" id="bsc">
+  <h3>Balanced Scorecard (Kaplan & Norton, 1992) <span class="tag ppt">PPT</span><span class="tag hot">Very high chance</span></h3>
+  <div class="one">Measures performance from <b>4 perspectives</b>, not just financial results, so you can see whether a strategy is turning into results.</div>
+  <div class="flow">
+    <div class="s"><b>Learning & Growth</b>Are we building the skills and capacity to improve?</div><div class="ar">→</div>
+    <div class="s"><b>Internal process</b>Are our core operations excellent?</div><div class="ar">→</div>
+    <div class="s"><b>Customer</b>Do customers see the value?</div><div class="ar">→</div>
+    <div class="s"><b>Financial</b>Results owners care about</div>
+  </div>
+  <p><b>Cause-and-effect logic:</b> Learning & Growth builds skills → which improve internal processes → which improve what customers experience → which finally shows up in financial results. Earlier stages are <b>leading indicators</b>; financial results are a <b>lagging indicator</b>.</p>
+  <p><b>Why "balanced":</b> it balances financial and non-financial measures, short and long term, internal and external, leading and lagging. <b>What it corrects:</b> traditional measurement looked only at past financial numbers (the last link in the chain). It's like a student who looks only at grades and never at study habits.</p>
+  <table>
+    <tr><th>Perspective</th><th>Bonsho's Momos KPI</th><th>Two-wheeler maker KPI (QB C11b)</th></tr>
+    <tr><td>Learning & Growth</td><td>% of staff trained on the standard chutney recipe</td><td>Training hours per worker; % of engineers trained in EV technology</td></tr>
+    <tr><td>Internal process</td><td>Order-to-pickup time under 5 min at peak</td><td>Defects per 1,000 bikes; production cycle time</td></tr>
+    <tr><td>Customer</td><td>% of repeat customers returning weekly</td><td>Customer satisfaction score; market share; repeat purchase</td></tr>
+    <tr><td>Financial</td><td>Campus stall breaks even within 4 months</td><td>Revenue growth; operating margin; ROCE</td></tr>
+  </table>
+  <p class="muted">Linking: trained engineers → fewer defects → happier customers and more repeat buying → higher margins and revenue.</p>
+  <div class="box tip"><b class="t">7S + BSC together</b>7S checks whether the organisation is <b>built right</b> (alignment). BSC checks whether it is <b>making progress</b> (results). Too many metrics make a scorecard nobody reads, so keep a few that are actually tracked.</div>
+  <div class="box warn"><b class="t">Discussion question</b>Revenue targets are met for 3 quarters, but staff turnover has doubled and complaints are rising. The company is neglecting <b>Learning & Growth</b> and <b>Customer</b>. Financial results will fall next.</div>
+</section>
+
+<section class="topic" id="implement">
+  <h3>Strategy implementation, evaluation criteria & CSFs <span class="tag syl">Syllabus Unit 4</span></h3>
+  <h4>Three dimensions of implementation (A. Nag Ch. 12)</h4>
+  <ul>
+    <li><b>Structural</b>: build the right organisation structure (functional, divisional, matrix, SBU). Chandler: <i>"structure follows strategy."</i> Also includes resource allocation.</li>
+    <li><b>Functional</b>: functional policies in marketing, finance, operations, HR and R&D that support the strategy.</li>
+    <li><b>Behavioural</b>: leadership, power and politics, corporate culture, values, ethics and social responsibility.</li>
+  </ul>
+  <h4>Implementation through HRM</h4>
+  <p>Hire people whose skills fit the strategy; train them; link appraisal and rewards to strategic goals; plan succession; manage change and redeployment. Example: Infosys's training campus supported its growth strategy.</p>
+  <h4>Implementation through values & ethics</h4>
+  <p>A code of conduct, ethical leadership (style), a whistle-blower system, and shared values (7S). Example: the Tata Code of Conduct, Infosys's governance culture.</p>
+  <h4>Pre-implementation evaluation: Suitability, Acceptability, Feasibility (SAF)</h4>
+  <table>
+    <tr><th>Suitability</th><th>Acceptability</th><th>Feasibility</th></tr>
+    <tr><td>Does the strategy fit the situation? Does it use strengths, fix weaknesses, grab opportunities and counter threats (SWOT)?</td><td>Will stakeholders accept its <b>returns, risk and reactions</b>? (shareholders, lenders, employees, government)</td><td>Can we actually do it with our <b>money, skills, people, technology and time</b>?</td></tr>
+  </table>
+  <p class="muted">Rumelt's criteria also exist: consistency, consonance (fit with environment), advantage, feasibility.</p>
+  <h4>Critical Success Factors (CSFs)</h4>
+  <p>The <b>few key areas where things must go right</b> for the business to succeed (Rockart, 1979). Examples: <b>airline</b>: on-time performance, seat load factor, low cost per seat-km · <b>food delivery</b>: delivery time, restaurant network · <b>FMCG</b>: distribution reach, brand · <b>momo cart</b>: taste consistency, location, hygiene. CSFs then become KPIs on the Balanced Scorecard.</p>
+</section>
+
+<section class="topic" id="control">
+  <h3>Strategic control <span class="tag syl">Syllabus Unit 4</span></h3>
+  <div class="one">Governance sets the rules; control asks <b>"are we on track, and is the track still right?"</b></div>
+  <table>
+    <tr><th>Type</th><th>What it does</th><th>Example</th></tr>
+    <tr><td><b>Premise control</b></td><td>Checks whether the <b>assumptions</b> (premises) the strategy was built on are still true, e.g. about demand, interest rates or regulation</td><td>An EV plan assumed FAME subsidies would continue; check whether they still do</td></tr>
+    <tr><td><b>Strategic surveillance</b></td><td>Broad, <b>unfocused monitoring</b> of everything inside and outside the firm for anything that may affect the strategy</td><td>Reading news, social media and competitor moves daily</td></tr>
+    <tr><td><b>Special alert control</b></td><td><b>Rapid response</b> to a sudden, unexpected event; crisis teams reconsider the strategy at once</td><td>COVID-19 lockdown, a plant fire, a sudden ban (Maggi 2015)</td></tr>
+    <tr><td><b>Implementation control</b></td><td>Checks whether the strategy is being carried out as planned: milestone reviews and monitoring key projects</td><td>Quarterly review of a new plant against its timeline</td></tr>
+  </table>
+  <p><b>Control process:</b> set standards → measure actual performance → compare with standards → find the deviation → take corrective action. <b>Post-implementation evaluation</b> uses <b>quantitative</b> measures (ROI, profit, market share, EPS) and <b>qualitative</b> ones (consistency, risk, employee morale, customer image).</p>
+</section>
+
+<section class="topic" id="sixsigma">
+  <h3>Six Sigma, MBO, MBE, SIS <span class="tag syl">Syllabus Unit 4</span></h3>
+  <h4>Six Sigma</h4>
+  <p>A data-driven quality method (Motorola, 1986; made famous by GE). Goal: no more than <b>3.4 defects per million opportunities</b>. Method: <b>DMAIC</b>: <b>D</b>efine the problem → <b>M</b>easure current performance → <b>A</b>nalyze the root causes → <b>I</b>mprove the process → <b>C</b>ontrol to sustain it. (DMADV is used for new processes.) Trained experts are called Green Belts and Black Belts. Indian example: <b>Wipro</b> was among the first Indian firms to adopt it; the Mumbai <b>dabbawalas</b> are often cited for Six Sigma-level accuracy.</p>
+  <p class="muted">Lean (Toyota) removes waste; Six Sigma removes variation. Together they are "Lean Six Sigma".</p>
+  <h4>MBO: Management by Objectives (Peter Drucker, 1954)</h4>
+  <p>Managers and employees <b>jointly set clear, measurable (SMART) objectives</b>, review progress regularly, and appraise performance against them. It links personal goals to company goals and motivates through participation.</p>
+  <h4>MBE: Management by Exception</h4>
+  <p>Managers step in <b>only when results move significantly away from the plan</b> (the "exceptions"). Routine work is handled by subordinates. This saves top management's time for strategic issues.</p>
+  <h4>Quantified corporate objectives</h4>
+  <p>Objectives written as numbers so they can be tracked, e.g. "ROI of 15%", "market share up from 12% to 18% in 2 years", "cut costs by 10%".</p>
+  <h4>Strategic Information Systems (SIS)</h4>
+  <p>IT systems that do more than record data: they <b>create competitive advantage or change how the firm competes</b>. Examples: Amazon's recommendation engine, Jio's digital platform, Zerodha's Kite, IRCTC online ticketing, Walmart's supplier data link. <b>MIS</b> supports routine management; <b>SIS</b> supports strategy.</p>
+</section>
+
+<section class="topic" id="decision">
+  <h3>Strategic decision-making & types of planning <span class="tag syl">Syllabus Unit 3</span></h3>
+  <div class="flow">
+    <div class="s"><b>1</b>Set objectives / define the problem</div><div class="ar">→</div>
+    <div class="s"><b>2</b>Scan and gather information</div><div class="ar">→</div>
+    <div class="s"><b>3</b>Generate alternatives</div><div class="ar">→</div>
+    <div class="s"><b>4</b>Evaluate them (SAF, BCG/GE)</div><div class="ar">→</div>
+    <div class="s"><b>5</b>Choose</div><div class="ar">→</div>
+    <div class="s"><b>6</b>Implement and get feedback</div>
+  </div>
+  <p><b>Types of strategic planning:</b> by time (long-range 5+ years, medium, short/operational) · by direction (top-down, bottom-up, participative/interactive) · Mintzberg's modes (entrepreneurial: a bold leader decides; adaptive: small step-by-step changes; planning: formal analysis) · deliberate vs emergent strategy.</p>
+  <p><b>Strategy activation (choice process):</b> once a strategy is chosen, it is "activated" by allocating resources, setting up structure and policies, and assigning responsibility.</p>
+  <p class="muted">Debate topic: <b>linking corporate objectives with strategic planning.</b> Objectives give the plan a measurable target; the plan explains how to reach it. Without objectives a plan has no direction; without a plan objectives are only wishes.</p>
+</section>
+
+<!-- ===================== UNIT 4 ===================== -->
+<h2 class="unit" id="u4">Unit 4 · Turnaround & Financial Distress<small>Restructuring sessions 1–3 · QB A23–A29, B19–B24, C2, C10, C12</small></h2>
+
+<section class="topic" id="triggers">
+  <h3>What is corporate restructuring? Triggers & warning signs <span class="tag ppt">PPT</span><span class="tag qb">QB A26, B22</span></h3>
+  <div class="one"><b>Corporate restructuring</b> = reorganising a company's <b>operational, financial or ownership</b> structure to revive profit and increase shareholder value.</div>
+  <h4>5 triggers of corporate distress</h4>
+  <table>
+    <tr><th>Trigger</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Industry disruption</td><td>A new business model makes the old one obsolete</td><td>Blockbuster vs Netflix</td></tr>
+    <tr><td>Technology shift</td><td>The core technology is overtaken</td><td>Kodak and digital photography; Nokia</td></tr>
+    <tr><td>Over-leverage</td><td>More debt than cash flows can carry</td><td>Jet Airways, grounded 2019</td></tr>
+    <tr><td>Bad M&A integration</td><td>Overpaying, or failing to integrate</td><td>Tata Steel–Corus (2007)</td></tr>
+    <tr><td>Declining core margins</td><td>"The cash cow stops giving milk"</td><td>IBM mainframes, early 1990s</td></tr>
+  </table>
+  <p class="muted">External triggers: disruption, technology. Internal triggers: leverage, M&A, margins. They rarely come alone; one usually exposes the others.</p>
+  <h4>Early warning signs of decline (QB A26, B22: "where would an outsider look?")</h4>
+  <table>
+    <tr><th>Symptom</th><th>Where an outsider sees it</th></tr>
+    <tr><td>Interest cost higher than operating profit (interest coverage &lt; 1)</td><td>Profit & loss statement</td></tr>
+    <tr><td>Falling sales or margins for several years; negative operating cash flow</td><td>Annual report, cash-flow statement</td></tr>
+    <tr><td>Suppliers demand cash-on-delivery; payments delayed</td><td>Trade talk, credit reports</td></tr>
+    <tr><td>Auditor raises a "going concern" doubt or qualifies the accounts; auditor resigns</td><td>Auditor's report</td></tr>
+    <tr><td>Independent directors or the CFO resign "for personal reasons"</td><td>Stock-exchange filings</td></tr>
+    <tr><td>Credit-rating downgrade; loans being "evergreened"; repeated bridge-loan requests</td><td>Rating agency reports, news</td></tr>
+    <tr><td>Promoter pledging shares; share price falling steeply</td><td>Shareholding pattern on BSE/NSE</td></tr>
+    <tr><td>Current ratio below 1; rising debt ÷ EBITDA</td><td>Balance sheet</td></tr>
+  </table>
+</section>
+
+<section class="topic" id="liquidity">
+  <h3>Liquidity problem vs Solvency crisis <span class="tag ppt">PPT</span><span class="tag qb">QB A23, B20, C2</span><span class="tag hot">Very high chance</span></h3>
+  <table>
+    <tr><th></th><th>Liquidity problem</th><th>Solvency crisis</th></tr>
+    <tr><td>Meaning</td><td>Can't pay the bills <b>this month</b>. The business earns money, but cash is stuck or late</td><td>Can <b>never</b> carry its obligations. The business model can't earn enough to service its debt; liabilities exceed what the business is worth</td></tr>
+    <tr><td>Cause</td><td><b>Timing</b>: slow receivables, a seasonal dip, a lender pulling a credit line</td><td><b>Structure</b>: too much debt, a broken business model</td></tr>
+    <tr><td>Remedy</td><td>Bridge finance, release working capital, reschedule payments</td><td>Deep debt restructuring (haircut, debt-for-equity) plus business change, or exit/IBC</td></tr>
+  </table>
+  <div class="box key"><b class="t">The acid test (memorise it)</b>"<b>If we injected cash today, would the same problem be back in six months?</b>" No → liquidity problem. Yes → solvency crisis.</div>
+  <table>
+    <tr><th>Signal</th><th>Formula</th><th>Liquidity warning</th><th>Solvency warning</th></tr>
+    <tr><td>Current ratio</td><td>Current assets ÷ current liabilities</td><td>Below 1.0</td><td>Below 1.0 for years</td></tr>
+    <tr><td>Cash runway</td><td>Cash ÷ monthly net burn</td><td>Under 3 months</td><td>The burn never stops</td></tr>
+    <tr><td>Interest coverage</td><td>EBIT ÷ interest</td><td>Temporarily below 1.5×</td><td>Below 1× for 3+ years</td></tr>
+    <tr><td>Debt ÷ EBITDA</td><td>Years of earnings needed to repay debt</td><td>Spikes in a bad year</td><td>Persistently above 5–6×</td></tr>
+    <tr><td>Net worth</td><td>Assets − liabilities</td><td>Positive</td><td>Negative</td></tr>
+  </table>
+  <p>Rule of thumb: <b>liquidity is about timing (this quarter); solvency is about structure (every quarter)</b>. Look at the trend, not one snapshot.</p>
+  <div class="box warn"><b class="t">Why the diagnosis matters</b>Treat a liquidity problem as a solvency crisis and you fire-sell good assets. Treat a solvency crisis as a liquidity problem and lenders throw good money after bad (evergreening, zombie companies).</div>
+  <h4>Emergency actions (Stage 2): "profit is an opinion, cash is a fact"</h4>
+  <div class="flow">
+    <div class="s"><b>SEE it</b>13-week cash-flow forecast: week by week, when does cash run out?</div><div class="ar">→</div>
+    <div class="s"><b>STOP it</b>Capex freeze: halt all capital spending that isn't committed or safety-critical</div><div class="ar">→</div>
+    <div class="s"><b>FREE it</b>Working-capital release: collect receivables, sell stock, renegotiate payables</div>
+  </div>
+  <p class="muted">Robbins & Pearce (1992): turnaround = <b>retrenchment</b> (cut costs and assets to survive) then <b>recovery</b>: an efficiency recovery if the decline was internal, or an entrepreneurial recovery (new markets/products) if it was caused by outside change.</p>
+</section>
+
+<section class="topic" id="zscore">
+  <h3>Altman Z-Score (1968) <span class="tag ppt">PPT</span><span class="tag qb">QB A25, B21, D6</span></h3>
+  <div class="one">Predicts the chance of bankruptcy within about 2 years by combining <b>5 financial ratios</b>. It was built for listed manufacturing firms.</div>
+  <div class="formula">Z = 1.2·X₁ + 1.4·X₂ + 3.3·X₃ + 0.6·X₄ + 1.0·X₅
+
+X₁ = Working capital ÷ Total assets          → short-term liquidity
+X₂ = Retained earnings ÷ Total assets        → cumulative profitability
+X₃ = EBIT ÷ Total assets                     → earning power   (biggest weight)
+X₄ = Market value of equity ÷ Total liabilities → cushion before insolvency
+X₅ = Sales ÷ Total assets                    → asset efficiency (turnover)</div>
+  <div class="ge" style="grid-template-columns:repeat(3,1fr)">
+    <div class="har">Distress zone<br>Z &lt; 1.81<br><small>High chance of failure within 2 years</small></div>
+    <div class="sel">Grey zone<br>1.81 – 2.99<br><small>Caution: watch the trend</small></div>
+    <div class="inv">Safe zone<br>Z &gt; 2.99<br><small>Low near-term risk</small></div>
+  </div>
+  <p><b>Ratio categories it combines (QB B21):</b> liquidity (X₁), cumulative profitability (X₂), operating profitability (X₃), leverage / market cushion (X₄), activity / efficiency (X₅).</p>
+  <details><summary>Worked example from class (Z = 1.01)</summary>
+    <p>Total assets 1,000 · working capital 50 · retained earnings (−80) · EBIT 20 · market value of equity 150 · total liabilities 900 · sales 900 (₹ cr)</p>
+    <div class="formula">X₁ = 50/1000 = 0.05   × 1.2 = 0.060
+X₂ = −80/1000 = −0.08 × 1.4 = −0.112
+X₃ = 20/1000 = 0.02   × 3.3 = 0.066
+X₄ = 150/900 = 0.167  × 0.6 = 0.100
+X₅ = 900/1000 = 0.90  × 1.0 = 0.899
+Z = 1.01  → DISTRESS</div>
+    <p>About 90% of the score comes from sales turnover: the firm moves volume but earns almost nothing. The fastest lever is <b>EBIT</b>, because it has the 3.3 weight. Positive working capital means near-term liquidity is OK; negative retained earnings and thin EBIT point to a <b>solvency</b> problem.</p>
+  </details>
+  <details><summary>Class activity answers (companies A–E)</summary>
+    <p>A Steel re-roller Z ≈ 2.10 (grey) · B Regional airline Z ≈ 0.21 (distress, solvency crisis) · C Textile exporter Z ≈ 1.99 (grey; profitable but negative working capital = a liquidity squeeze) · D Real-estate developer Z ≈ 0.70 (distress mainly because sales are tiny compared with assets; the model doesn't fit real estate well) · E Mid-size IT services Z ≈ 7.41 (safe).</p>
+  </details>
+  <p><b>Limitations:</b> built for listed US manufacturing firms (X₄ needs a market price) · industries with heavy assets and low sales (real estate) score badly · uses accounting data that can be manipulated · it is an early warning, not a verdict. Emerging markets often use the Z″ version.</p>
+  <div class="box tip"><b class="t">What a lender should do (QB D6)</b>Z = 1.4 (distress) → stop new lending, demand more collateral, start restructuring or recovery talks, consider IBC. Z = 2.4 (grey) → lend cautiously with tighter covenants and monitor the 3-year trend. Z = 3.6 (safe) → normal lending.</div>
+</section>
+
+<section class="topic" id="turnaround">
+  <h3>Stages of a corporate turnaround <span class="tag ppt">PPT</span><span class="tag qb">QB A24, B19, C10</span><span class="tag hot">High chance</span></h3>
+  <div class="flow">
+    <div class="s"><b>1. Decline & crisis recognition</b>Admit the problem<br><small>weeks</small></div><div class="ar">→</div>
+    <div class="s"><b>2. Emergency & cash stabilisation</b>Stop the bleeding<br><small>0–6 months</small></div><div class="ar">→</div>
+    <div class="s"><b>3. Operational alignment</b>Fix the engine<br><small>6–18 months</small></div><div class="ar">→</div>
+    <div class="s"><b>4. Strategic reconstitution</b>Choose where to win<br><small>1–3 years</small></div><div class="ar">→</div>
+    <div class="s"><b>5. Sustainable growth</b>Build to last<br><small>3+ years</small></div>
+  </div>
+  <table>
+    <tr><th>Stage</th><th>Core question</th><th>Typical moves (pillar)</th></tr>
+    <tr><td>1 Recognition</td><td>Do we admit how bad it really is?</td><td>Independent diagnosis, honest numbers, often new leadership (organisational)</td></tr>
+    <tr><td>2 Stabilisation</td><td>Will we survive the next 13 weeks?</td><td>Cash forecast, stop losses, talk to creditors, sell non-core assets (financial)</td></tr>
+    <tr><td>3 Operational alignment</td><td>Can we make money on what we keep?</td><td>Consolidate plants, fix the supply chain (operational)</td></tr>
+    <tr><td>4 Strategic reconstitution</td><td>Where will we win next?</td><td>Refocus the portfolio, a new business model, build capabilities (strategic)</td></tr>
+    <tr><td>5 Sustainable growth</td><td>How do we avoid the next crisis?</td><td>Reinvest, culture, governance, early-warning systems</td></tr>
+  </table>
+  <p><b>"Survival first, strategy second."</b> Each stage earns the right to attempt the next.</p>
+  <div class="box key"><b class="t">Where do turnarounds fail? (QB B19, C10b)</b>
+  <b>Stage 1</b> is the hardest psychologically: <b>denial is the norm</b>, so firms act too late (Jet Airways). But <b>most failures happen at implementation (Stages 3–4)</b> because:
+  <ol>
+    <li>Cost cuts are made but the strategy is never fixed ("cuts don't create a future")</li>
+    <li>Culture resists: people hide bad news (Ford before Mulally)</li>
+    <li>Cash runs out before results show (the wrong sequence)</li>
+    <li>Victory is declared too soon (Kotter); change fatigue from endless rounds of cuts</li>
+    <li>Dependence on one "hero" leader (Ghosn)</li>
+  </ol>
+  <b>What the board can do:</b> appoint credible new leadership or a turnaround officer · set a few measurable, time-bound commitments (like Nissan's 3 promises) · track a 13-week cash forecast and a Balanced Scorecard · communicate honestly with all stakeholders · reward bringing bad news early · build institutions, not heroes.</div>
+</section>
+
+<section class="topic" id="pillars">
+  <h3>The 4 pillars of restructuring + IBM case <span class="tag ppt">PPT</span><span class="tag hot">MCQ favourite</span></h3>
+  <table>
+    <tr><th>Pillar</th><th>Question</th><th>Tools</th><th>Watch out</th></tr>
+    <tr><td><b>Financial</b></td><td>How is the company funded? → fix the balance sheet</td><td>Debt-for-equity swaps, refinancing and rescheduling, selling non-core assets</td><td>It buys time, not a business model</td></tr>
+    <tr><td><b>Operational</b></td><td>How does the work get done? → fix the cost base</td><td><b>Plant consolidation, supply-chain optimisation, workforce rightsizing</b></td><td>Cut the fat, not the muscle (R&D, key talent)</td></tr>
+    <tr><td><b>Organisational</b></td><td>Who decides, through how many layers? → fix the structure</td><td>Delayering, centralisation, decentralisation</td><td>Structure follows strategy; redrawing boxes alone does nothing</td></tr>
+    <tr><td><b>Strategic</b></td><td>Which businesses should we be in? → fix the direction</td><td><b>Exit non-viable units (sell, close, spin off, demerge), refocus on core competencies</b>, redefine the business model</td><td>"Core" is defined by customers and capabilities, not history or sentiment</td></tr>
+  </table>
+  <div class="box tip"><b class="t">Which pillar? (class quick check)</b>Banks convert ₹2,000 cr of loans into a 30% stake → Financial · close 3 of 7 plants → Operational · management layers cut from 9 to 5 → Organisational · loss-making retail division sold to a rival → Strategic (also raises cash) · all buying moved to one central team → Organisational (centralisation) · loan tenor stretched from 5 to 10 years → Financial. "Exiting non-core activities to focus on the core" is driven by the principle of <b>refocusing</b>.</div>
+  <div class="box eg"><b class="t">IBM 1993: "Who says elephants can't dance?"</b>
+  <b>Crisis:</b> $16B losses (1991–93), an $8.1B loss in 1993 alone, market value down to $29B from over $100B. The board planned to break IBM into "Baby Blues".<br>
+  <b>Lou Gerstner</b> (an outsider from RJR Nabisco and AmEx) kept IBM <b>whole</b>. His insight: customers wanted someone to make all the boxes work together, and only IBM could integrate hardware, software and services.<br>
+  Financial: dividend cut, $8.9B charge, Federal Systems sold · Operational: 100,000+ job cuts, cheaper mainframes · Organisational: fiefdoms replaced by customer teams; pay tied to IBM-wide results · Strategic: built IBM Global Services, bought Lotus, bet on "e-business".<br>
+  <b>Result:</b> market value $29B → $168B (2002); services revenue $7.4B → $30B. "Culture isn't just one aspect of the game, it is the game."</div>
+  <p><b>Key insights:</b> 1) sequence matters: cash before strategy 2) cuts don't create a future; only strategic restructuring gives a reason to exist 3) a breakup is a real option, but stay whole when the parts are worth more together.</p>
+</section>
+
+<section class="topic" id="finrest">
+  <h3>Financial restructuring toolkit <span class="tag ppt">PPT</span><span class="tag qb">QB A27, B23, D4</span></h3>
+  <div class="one"><b>Financial restructuring</b> changes how a company is funded so it can survive on the cash it earns.</div>
+  <table>
+    <tr><th>Gentle (these buy time: a liquidity fix)</th><th>Painful (these share the loss: a solvency fix)</th></tr>
+    <tr><td><b>Reschedule</b>: stretch repayments over more years<br><b>Cut the rate</b>: lower interest<br><b>Refinance</b>: replace costly debt with cheaper, longer debt</td>
+        <td><b>Haircut</b>: lenders accept less than they are owed<br><b>Debt-for-equity swap</b>: lenders become owners<br><b>One-time settlement (OTS)</b>: a lump sum closes the loan at a discount</td></tr>
+  </table>
+  <p>Also: <b>fresh equity</b> (rights issue, promoter or new investor money) and <b>asset sales</b> (sell non-core assets to repay debt).</p>
+  <div class="formula">Haircut % = (Amount owed − Amount recovered) ÷ Amount owed × 100
+₹100 owed, ₹40 recovered → 60% haircut</div>
+  <p><b>Why would a lender accept a haircut?</b> Because ₹40 from a living company beats ₹25 from selling its machines. Lenders compare <b>resolution value</b> (the company keeps running) with <b>liquidation value</b> (sold in pieces). Liquidation value is the <b>floor</b> of every negotiation.</p>
+  <div class="box eg"><b class="t">Debt-for-equity example</b>₹1,000 cr of debt at 10% = ₹100 cr interest, but the business earns only ₹80 cr (coverage 0.8×, it can never catch up). Lenders convert ₹600 cr into 60% of the shares; the old owners keep 40%. Debt is now ₹400 cr, interest ₹40 cr, so coverage is 2×. Lenders give up a fixed claim for an uncertain upside.</div>
+  <table>
+    <tr><th>Stakeholder</th><th>Gives up</th><th>Gets</th></tr>
+    <tr><td>Lenders</td><td>Haircut or a swap for shares</td><td>More than liquidation would give</td></tr>
+    <tr><td>Shareholders / promoters</td><td>Diluted or wiped out</td><td>A company that still exists</td></tr>
+    <tr><td>Employees</td><td>Possible job and pay cuts</td><td>Most jobs saved</td></tr>
+    <tr><td>Suppliers</td><td>Old bills partly cut</td><td>A customer that keeps buying</td></tr>
+    <tr><td>Government</td><td>Some tax dues</td><td>Future taxes, jobs, output</td></tr>
+  </table>
+  <div class="box mem"><b class="t">Terms</b><b>Evergreening</b>: giving a struggling borrower a new loan just to repay the old one, so the loan looks "green" while the hidden loss grows. RBI's 2015 Asset Quality Review exposed this, which is one reason IBC was needed in 2016. <b>Zombie company</b>: a firm whose operating profit can't cover its interest year after year (coverage &lt; 1× for 3 years) and survives only because lenders roll over its loans.</div>
+</section>
+
+<section class="topic" id="ibc">
+  <h3>IBC 2016: the resolution process & liquidation waterfall <span class="tag ppt">PPT</span><span class="tag qb">QB A28, A29, B24, C12, D8</span><span class="tag hot">Very high chance</span></h3>
+  <p><b>IBC = Insolvency and Bankruptcy Code, 2016.</b> It put <b>creditors in control</b> ("creditor in possession", not "debtor in possession") with a time-bound process.</p>
+  <h4>CIRP: Corporate Insolvency Resolution Process (6 steps)</h4>
+  <div class="flow">
+    <div class="s"><b>1. Default</b>Missed payment of <b>₹1 crore or more</b> (Section 4)</div><div class="ar">→</div>
+    <div class="s"><b>2. NCLT admits</b>A <b>moratorium</b> stops all lawsuits and recovery</div><div class="ar">→</div>
+    <div class="s"><b>3. Professional in charge</b>The board is suspended; an Interim Resolution Professional (IRP) and then a Resolution Professional (RP) run the company</div><div class="ar">→</div>
+    <div class="s"><b>4. CoC formed</b>The Committee of Creditors, made up of financial creditors</div><div class="ar">→</div>
+    <div class="s"><b>5. Bids & vote</b>Resolution plans are invited; the CoC approves with <b>≥ 66%</b> of votes</div><div class="ar">→</div>
+    <div class="s"><b>6. Outcome</b>NCLT approves the plan, <b>or the company is liquidated</b></div>
+  </div>
+  <div class="box key"><b class="t">Key facts</b>
+  <b>Adjudicating authority:</b> <b>NCLT</b> (National Company Law Tribunal); appeals go to NCLAT, then the Supreme Court. Regulator: IBBI.<br>
+  <b>Who can file:</b> a financial creditor (Sec 7), an operational creditor (Sec 9), or the company itself (Sec 10).<br>
+  <b>Time limit:</b> 180 days + 90 days extension, <b>330 days maximum including litigation</b>. In practice many cases take much longer.<br>
+  <b>Committee of Creditors (CoC):</b> made up of <b>financial creditors</b> (banks, bondholders), excluding any related to the debtor. Voting is by the value of their debt. It approves or rejects the resolution plan (66%) and makes the key decisions. Operational creditors (suppliers, staff) attend but don't vote.<br>
+  <b>Section 29A:</b> bars ineligible people from bidding: <b>wilful defaulters, promoters whose accounts have been NPAs for over a year (unless they clear the dues), disqualified directors, and people connected to them</b>. <i>Why it matters:</i> it stops defaulting promoters buying their company back cheaply after the haircut (Essar's Ruias offered about ₹54,000 cr and were rejected).</div>
+  <h4>Section 53: liquidation waterfall (who gets paid first)</h4>
+  <ol class="water">
+    <li>Costs of the insolvency process and liquidation</li>
+    <li><b>Workmen's dues (24 months) + secured creditors</b> who give up their security (they rank equally)</li>
+    <li>Other employees' wages (12 months)</li>
+    <li><b>Unsecured financial creditors</b></li>
+    <li>Government dues (up to 2 years) + any remaining unpaid secured debt</li>
+    <li>Other debts and dues (e.g. operational creditors)</li>
+    <li>Preference shareholders</li>
+    <li><b>Equity shareholders: LAST</b></li>
+  </ol>
+  <p>Each level is paid in full before the next gets anything. <b>Equity ranks last</b> because shareholders are owners and residual claimants: they take the most risk and get the upside in good times, so they absorb losses first. This is why shareholders accept dilution in a restructuring rather than face liquidation.</p>
+  <div class="box eg"><b class="t">Landmark cases</b>
+  <b>Bhushan Steel</b>: the first of the RBI's "dirty dozen" to be resolved. Admitted July 2017; Tata Steel paid about ₹35,200 cr (May 2018) for a 72.65% stake; the old promoters exited.<br>
+  <b>Essar Steel</b>: admitted Aug 2017; ArcelorMittal–Nippon paid about ₹42,000 cr; the Supreme Court (Nov 2019) upheld the <b>primacy of the CoC's commercial decision</b>; now AM/NS India.<br>
+  <b>Jet Airways</b>: admitted 2019, plan approved 2021 but never implemented, liquidated 2024. <b>Delay destroys value.</b></div>
+  <p><b>What IBC changed:</b> promoters now fear losing control, so many settle before admission. <b>What it didn't:</b> cases often run beyond 330 days; average recovery is only about 30% of claims; many companies arrive too late and are liquidated.</p>
+  <h4>Voluntary liquidation vs liquidation after CIRP (QB A35)</h4>
+  <table>
+    <tr><th>Voluntary liquidation (Sec 59)</th><th>Liquidation after a failed CIRP (Sec 33)</th></tr>
+    <tr><td>A <b>solvent</b> company chooses to close; it has not defaulted</td><td>An <b>insolvent</b> company whose resolution failed</td></tr>
+    <tr><td>Decided by shareholders (special resolution) with a declaration of solvency; creditors with two-thirds by value approve</td><td>Ordered by <b>NCLT</b> when no plan is approved in time or the CoC decides to liquidate</td></tr>
+    <tr><td>All creditors usually paid in full</td><td>Creditors usually take big haircuts; equity gets nothing</td></tr>
+  </table>
+</section>
+
+<!-- ===================== UNIT 5 ===================== -->
+<h2 class="unit" id="u5">Unit 5 · Restructuring & Divestment<small>Restructuring sessions 4–6 · QB A30–A35, B25–B29, C3, C4, C8</small></h2>
+
+<section class="topic" id="stratrest">
+  <h3>Strategic restructuring <span class="tag ppt">PPT</span></h3>
+  <div class="one">Changing <b>what business the company is in</b>, and how it plans to win there. It takes 1–3 years and comes last, but without it the company fixes its finances only to fail again.</div>
+  <p><b>Route:</b> find the core (core competence) → sort the portfolio (BCG/GE) → choose the restructuring option.</p>
+  <table>
+    <tr><th>Option</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td>Refocus</td><td>Shrink back to the core and invest there</td><td>LEGO (2004–05) went back to the brick</td></tr>
+    <tr><td>Divest</td><td>Sell a unit to another company for cash</td><td>Ford sold JLR to Tata (2008)</td></tr>
+    <tr><td>Demerge</td><td>Split into separate listed firms with the same shareholders</td><td>Reliance → Jio Financial (2023); ITC Hotels (2025); Bajaj (2007–08)</td></tr>
+    <tr><td>Carve-out</td><td>Sell <b>part</b> of a unit's shares to the public in an IPO</td><td>Bajaj Housing Finance IPO (2024)</td></tr>
+    <tr><td>Exit</td><td>Close a product line that can't be fixed</td><td>Bajaj stopped making scooters (2009)</td></tr>
+    <tr><td>Acquire to fill gaps</td><td>Buy what the core is missing</td><td>IBM bought PwC Consulting (2002)</td></tr>
+  </table>
+  <div class="box eg"><b class="t">Bajaj case</b>1) <b>Demerger</b> (2007–08): Bajaj Auto split into Bajaj Auto (vehicles), Bajaj Finserv (finance) and Bajaj Holdings (investments). 2) <b>Exit scooters</b> (2009): sales had fallen to a few hundred a month, so Bajaj focused on high-margin motorcycles (Pulsar, KTM stake). Twist: the scooter market boomed (Honda Activa) and Bajaj returned in 2020 with the electric Chetak. Lesson: <b>focus is a choice for now, not forever</b>; keep reviewing the portfolio.</div>
+  <p><b>Insights:</b> profitable isn't the same as core (a unit can make money and still belong to someone else) · shrink to grow · the portfolio is never finished.</p>
+</section>
+
+<section class="topic" id="divest">
+  <h3>Divestiture vs Demerger vs Equity carve-out <span class="tag ppt">PPT</span><span class="tag qb">QB A30–A32, B25, B26, C3, C8</span><span class="tag hot">Very high chance</span></h3>
+  <table>
+    <tr><th></th><th>Divestiture</th><th>Demerger / spin-off</th><th>Equity carve-out</th></tr>
+    <tr><td>Who owns the unit afterwards?</td><td><b>The buyer</b></td><td><b>Existing shareholders</b>, through a new listed company (same proportion)</td><td><b>Parent keeps the majority</b>; the public buys a minority</td></tr>
+    <tr><td>Does the parent get cash?</td><td><b>Yes</b>: the sale price</td><td><b>No</b>: shares are handed out</td><td><b>Yes</b>: IPO proceeds (but only for a part)</td></tr>
+    <tr><td>Does the parent keep control?</td><td>No</td><td>No (separate board)</td><td>Yes</td></tr>
+    <tr><td>Best when…</td><td>The unit is worth more to someone else</td><td>Both businesses are strong but very different</td><td>The unit needs its own capital but still fits</td></tr>
+  </table>
+  <div class="box key"><b class="t">In a cash crisis, divestiture comes first</b>It is the only option that brings in a <b>large cheque quickly</b>. A demerger raises no cash; it is a strategic choice for healthy companies. A carve-out raises some cash but only for a minority stake.</div>
+  <p><b>Spin-off vs carve-out:</b> in a spin-off, shares of the new company are <i>distributed free</i> to existing shareholders (no cash). In a carve-out, shares are <i>sold to new investors</i> in an IPO (cash comes in, and the parent keeps control).</p>
+  <p><b>Divestiture vs demerger:</b> a divestiture sells to an outsider for cash and ownership leaves the group. A demerger splits the company but the same shareholders own both parts, with no cash.</p>
+  <h4>Why split up? The conglomerate discount</h4>
+  <p>Investors often value a diversified group at <b>less than the sum of its parts</b>. A demerger can raise combined value because:</p>
+  <ol>
+    <li><b>Clearer for investors</b>: each business is valued against its own peers</li>
+    <li><b>Sharper management</b>: each CEO owns one set of results, with no hiding behind the group</li>
+    <li><b>Better use of capital</b>: cash from a mature business no longer subsidises a weak one</li>
+    <li>Each business can raise capital and set strategy suited to its own needs</li>
+  </ol>
+  <p class="muted">Counter-point: IBM, where the parts were worth more together. Restructuring alone may not remove the discount; investors also need good governance and capital discipline.</p>
+  <h4>Why would a profitable company divest? (QB B26)</h4>
+  <ol>
+    <li>The unit is not <b>core</b> and doesn't fit the strategy</li>
+    <li>It is <b>worth more to another owner</b>, who will pay a good price</li>
+    <li>To <b>raise cash</b> to repay debt or fund stars</li>
+    <li>To focus management attention</li>
+    <li>Regulatory reasons or to remove the conglomerate discount</li>
+  </ol>
+  <p class="muted">Examples: ITC Hotels demerger, Tata Steel Europe restructuring, Ford selling JLR.</p>
+</section>
+
+<section class="topic" id="oprest">
+  <h3>Operational restructuring <span class="tag ppt">PPT</span><span class="tag qb">QB A33, B27, C4, D5</span></h3>
+  <div class="one">Changing <b>how the work gets done</b> (plants, suppliers, processes, people) so the company makes money on the businesses it keeps. This is Stage 3: operational alignment.</div>
+  <h4>6 levers</h4>
+  <table>
+    <tr><th>Lever</th><th>Meaning</th></tr>
+    <tr><td><b>Plant consolidation</b></td><td>Fewer, fuller plants: a closed plant's fixed costs disappear and the remaining plants run fuller</td></tr>
+    <tr><td><b>Procurement</b></td><td>Fewer, bigger suppliers; renegotiate; centralise buying; design parts to cost</td></tr>
+    <tr><td><b>Workforce rightsizing</b></td><td>Match headcount to real demand, fairly and once</td></tr>
+    <tr><td><b>Process improvement (lean)</b></td><td>Remove waste from every step</td></tr>
+    <tr><td><b>Complexity reduction</b></td><td>Fewer models, platforms, parts and variants</td></tr>
+    <tr><td><b>Make or buy</b></td><td>Outsource what others do better; bring back what is core</td></tr>
+  </table>
+  <div class="box eg"><b class="t">Nissan Revival Plan (Carlos Ghosn, 1999)</b>Nissan lost money in 7 of 8 years; its Japanese plants ran at 53% capacity. The plan: close 5 plants, cut 21,000 jobs (mostly through attrition, part-time staff and early retirement), cut suppliers from 1,145 to about 600, cut platforms from 24 to 15, aim for 82% utilisation and cut purchasing costs by 20%. Purchasing was 60% of costs, so a 20% cut there = a 12% cut in total costs. It returned to profit in FY2000 and met all 3 promises early. Ghosn promised to resign if he missed any.</div>
+  <h4>Lean: Toyota's 7 wastes ("TIMWOOD")</h4>
+  <p><b>T</b>ransport · <b>I</b>nventory · <b>M</b>otion · <b>W</b>aiting · <b>O</b>ver-production · <b>O</b>ver-processing · <b>D</b>efects. Some add an 8th: unused talent. <b>Gemba</b> = "the real place": managers go to the shop floor to see problems first-hand.</p>
+  <h4>Rightsizing: from gentle to painful</h4>
+  <p>Hiring freeze → natural attrition → redeploy and retrain → fewer hours / part-time → voluntary retirement (VRS) → layoffs. "Cut fairly, explain why, support those who leave, and do it once, not in endless rounds."</p>
+  <h4>Sequence the fixes</h4>
+  <p><b>0–3 months, quick wins:</b> freeze hiring and overtime, cut discretionary spending, sell surplus stock, renegotiate the biggest supplier contracts · <b>3–12 months, structural cost:</b> consolidate plants, rationalise suppliers, rightsize, cut variety · <b>1–3 years, lasting capability:</b> lean, shared platforms, performance pay, quality as a habit.</p>
+  <div class="box warn"><b class="t">When cost-cutting goes too far (QB B27, C4b)</b>Skipping <b>maintenance</b> saves cash now but causes breakdowns or accidents later · the <b>best people leave</b> first · <b>suppliers</b> fight back (cut quality, demand cash upfront) · <b>quality slips</b> (LEGO's outsourcing 2006–08). "Don't eat the seed corn." <b>Deferring maintenance is cost deferral, not restructuring</b>: it doesn't change the cost structure, it just moves the cost (with interest) into the future.</div>
+  <div class="formula">Break-even volume = Fixed cost ÷ (Price − Variable cost per unit)
+Capacity utilisation = Actual output ÷ Capacity × 100
+Payback period = One-time cost ÷ Annual saving</div>
+  <p><b>Why closing a plant can raise profit with the same output:</b> fixed costs are spread over fewer units when plants run half empty. Closing one removes its whole fixed cost, and the surviving plants run fuller, so each unit carries less overhead.</p>
+</section>
+
+<section class="topic" id="orgrest">
+  <h3>Organisational restructuring <span class="tag ppt">PPT</span><span class="tag qb">QB A34, B28, B29</span></h3>
+  <div class="one">Changing <b>who decides, who reports to whom, and how people behave</b>, so that the plan actually gets carried out. Structure (the boxes) → processes (how decisions flow) → culture (how people really behave). You can redraw the org chart in a day; changing culture takes years.</div>
+  <table>
+    <tr><th>Structure</th><th>Grouped by</th><th>+</th><th>−</th></tr>
+    <tr><td><b>Functional</b></td><td>Skill: engineering, production, sales, finance</td><td>Deep expertise, efficient</td><td>Slow across departments; silos</td></tr>
+    <tr><td><b>Divisional</b></td><td>Product or region, each running its own show</td><td>Fast, close to customers, clear accountability</td><td>Duplication; divisions compete</td></tr>
+    <tr><td><b>Matrix</b></td><td>Reports to both a function and a product/region</td><td>Balances skill and focus</td><td>Two bosses, confusion, conflict</td></tr>
+  </table>
+  <p><b>When to move from functional to divisional (QB B28):</b> when the company grows into many products or regions, decisions get stuck at the top, and markets need faster, local responses. (Chandler: structure follows strategy; diversification leads to a divisional structure.)</p>
+  <h4>Delayering: spans and layers</h4>
+  <div class="formula">Layers ≈ log(employees) ÷ log(span of control)
+10,000 staff, span 4  → about 7 layers (4⁷ = 16,384)
+10,000 staff, span 10 → about 4 layers (10⁴ = 10,000)</div>
+  <p>Every layer filters out bad news and slows decisions. Delayering = widening spans to remove layers. Too wide (25+) and managers can't coach anyone.</p>
+  <p><b>Centralise or decentralise in a crisis?</b> "<b>Centralise money; decentralise problem-solving.</b>" Centralise cash, debt, big spending, purchasing (Nissan) and brand/platforms (One Ford). Decentralise customer service, day-to-day operations and improvement ideas.</p>
+  <h4>Culture is an iceberg (Schein, 1985)</h4>
+  <p><b>Artifacts</b> (what you see: Ford's 320 charts, all green) → <b>espoused values</b> (what people say: "we value openness") → <b>basic assumptions</b> (what people really believe, unspoken: "bringing bad news ends your career"). Changing slogans does nothing; you must change the hidden assumptions.</p>
+  <div class="box eg"><b class="t">Ford and Alan Mulally (2006)</b>In weekly Thursday reviews every chart was green while Ford was losing billions. When Mark Fields showed the first red chart, Mulally <b>clapped</b>. That proved red was rewarded, not punished, and changed the culture ("One Ford"). The opposite lesson from Ghosn: turnarounds need <b>institutions, not just heroes</b>.</div>
+  <h4>Kotter's 8 steps of leading change (1996)</h4>
+  <p>1 Create urgency (the "burning platform") · 2 Build a guiding team · 3 Form a vision · 4 Communicate it · 5 Remove obstacles · 6 Create quick wins · 7 Build on the change (keep going) · 8 Anchor it in the culture. Most efforts fail at step 1 (not enough urgency) or by declaring victory too soon.</p>
+  <h4>Mendelow's power–interest grid (1991) <span class="tag hot">Draw it</span></h4>
+  <div class="m2">
+    <div></div><div class="ax">Low interest</div><div class="ax">High interest</div>
+    <div class="ax">High power</div>
+    <div class="c g3"><b>Keep satisfied</b>Government, regulators, big shareholders</div>
+    <div class="c g4"><b>Manage closely</b>Lenders, unions, key customers</div>
+    <div class="ax">Low power</div>
+    <div class="c g2"><b>Monitor</b>General public</div>
+    <div class="c g1"><b>Keep informed</b>Employees, suppliers, dealers, local community</div>
+  </div>
+  <p>Positions shift: in a plant closure, employees (organised in a union) and the state government move up to "manage closely" fast. Villagers move up when media, NGOs, courts or politicians take up their cause.</p>
+  <p><b>Why organisational restructuring fails (QB B29):</b> only the boxes change, not the culture · poor or late communication spreads rumours and fear · the best people leave · no link to strategy · middle managers resist · repeated rounds of change cause fatigue.</p>
+</section>
+
+<!-- ===================== UNIT 6 ===================== -->
+<h2 class="unit" id="u6">Unit 6 · Governance, Ethics & ESG<small>Governance parts 1–3 · QB A36–A42, B30–B36, C5–C7, C14, D1–D3</small></h2>
+
+<section class="topic" id="gov">
+  <h3>Corporate governance & the agency problem <span class="tag ppt">PPT</span><span class="tag qb">QB A36, A37, A40, B30, B31, C7</span><span class="tag hot">High chance</span></h3>
+  <div class="one"><b>Corporate governance</b> = "the system by which companies are directed and controlled" (<b>Cadbury Report, UK 1992</b>).</div>
+  <table>
+    <tr><th>Directing: the board's job</th><th>Managing: management's job</th></tr>
+    <tr><td>Approve strategy and big decisions; hire, pay and remove the CEO; watch performance, risk and honest reporting; answer to shareholders</td><td>Run the business day to day; turn strategy into results; report truthfully to the board</td></tr>
+  </table>
+  <p class="muted">Analogy: the board is the cricket selection committee; it picks the captain and reviews performance but doesn't bat.</p>
+  <h4>The Principal–Agent problem (Jensen & Meckling, 1976)</h4>
+  <p><b>Owners (principals = shareholders)</b> hire <b>managers (agents)</b> to run the company, but managers may pursue their own interests (pay, power, job security) instead of long-term shareholder value. <b>Information asymmetry</b> makes it worse: managers know more than owners. Symptoms: empire building, excessive perks and pay, hiding bad news.</p>
+  <p><b>Ways to control it (QB B30):</b> 1) an independent board that monitors 2) audit committees and statutory auditors 3) pay linked to long-term performance (stock options) 4) shareholder voting and proxy advisers 5) the threat of takeover 6) disclosure rules from SEBI and the Companies Act.</p>
+  <h4>India's twist: the Principal–Principal conflict</h4>
+  <table>
+    <tr><th>Classic agency model (US/UK)</th><th>Principal–principal model (India, Asia)</th></tr>
+    <tr><td>Widely held firms: thousands of small shareholders, nobody in charge</td><td>Promoter-controlled firms: a family or group holds a controlling stake</td></tr>
+    <tr><td>Professional managers hold the power</td><td>The promoter often chairs the board and runs the company</td></tr>
+    <tr><td>Conflict: <b>managers vs owners</b></td><td>Conflict: <b>controlling owner vs minority owners</b></td></tr>
+  </table>
+  <p><b>Why it dominates in India (QB A37):</b> most large Indian listed companies have an identifiable promoter group with a big stake and board control, so the main risk is the promoter benefiting at the expense of minority shareholders. The main danger sign is <b>related-party transactions</b>.</p>
+  <div class="box warn"><b class="t">Tunnelling (Johnson, La Porta et al., 2000)</b>When controlling shareholders move money or assets out of the company to businesses they own, through <b>over-priced purchases, cheap sales, loans or royalties</b>, at the expense of minority shareholders. Example: Satyam's board approved buying Maytas (owned by Raju's family) for $1.6 billion. A contract to buy from the promoter's brother at 18% above market is also tunnelling.</div>
+  <h4>Tools of governance</h4>
+  <p><b>Internal:</b> the board, independent directors, the audit committee, pay linked to long-term results. <b>External:</b> statutory auditors, regulators (SEBI, MCA), shareholder votes, the takeover threat, analysts, media, whistle-blowers. No single tool is enough; governance is a <b>chain of checks</b>. The weak point: one person sitting in two boxes (e.g. promoter = chairman + CEO).</p>
+  <h4>Controls on the principal–principal conflict in Indian law (QB C7b) and their limits</h4>
+  <table>
+    <tr><th>Mechanism</th><th>Limitation</th></tr>
+    <tr><td>Independent directors (1/3 or 1/2 of the board)</td><td>They are often chosen by the promoter, so their independence can be on paper only (Satyam)</td></tr>
+    <tr><td>Related-party transaction approval: audit committee + majority of minority shareholders</td><td>Deals can be split into smaller ones to stay below thresholds; valuations can be "friendly"</td></tr>
+    <tr><td>Audit committee + statutory auditor rotation</td><td>Auditors are paid by the company; they may not verify independently (Satyam's cash)</td></tr>
+    <tr><td>Class-action suits and oppression petitions (NCLT)</td><td>Slow and costly; e.g. the 10% shareholding threshold (Tata–Mistry)</td></tr>
+  </table>
+</section>
+
+<section class="topic" id="board">
+  <h3>Boards, independent directors & India's rules <span class="tag ppt">PPT</span><span class="tag qb">QB A38, A39, B32, B33, C14, D2, D3</span></h3>
+  <table>
+    <tr><th>Executive director</th><th>Non-executive director (NED)</th><th>Independent director (ID)</th></tr>
+    <tr><td>Also works in the company (CEO, CFO, MD); brings inside knowledge</td><td>Doesn't work in the company, but <b>may be linked to it</b>, e.g. represents the promoter family or a lender (nominee)</td><td><b>No material relationship</b> with the company, promoters or management; brings outside judgement and protects all shareholders</td></tr>
+  </table>
+  <p><b>NED vs ID (QB A38):</b> every ID is a NED, but not every NED is independent. A NED can be a promoter's relative or a nominee; an ID must pass independence tests (no pecuniary relationship, not a relative, no recent audit or legal link), serves a fixed term, and gets only sitting fees and commission, no stock options.</p>
+  <div class="box warn"><b class="t">Who is NOT independent (common trap)</b>A promoter's family member · an ex-auditor partner within the 3-year cooling-off period · the MD of a major supplier (material business link) · a lawyer whose firm earns a big share of its fees from the company · a nominee director of a lending bank · the company's own CFO or executives.</div>
+  <table>
+    <tr><th>Rule</th><th>Requirement</th><th>Source</th></tr>
+    <tr><td>Independent directors</td><td>At least <b>one-third</b> of the board</td><td>Companies Act 2013 (Sec 149)</td></tr>
+    <tr><td>…if the chair is an executive or a promoter</td><td>At least <b>half</b> the board</td><td>SEBI LODR 2015</td></tr>
+    <tr><td>Women directors</td><td>At least one woman director</td><td>Companies Act 2013</td></tr>
+    <tr><td>ID tenure</td><td>Up to two terms of 5 years each</td><td>Companies Act 2013</td></tr>
+    <tr><td>Audit committee</td><td>Minimum 3 members, <b>two-thirds independent, chaired by an ID</b>; all financially literate, at least one with accounting/financial expertise</td><td>Sec 177 + LODR</td></tr>
+    <tr><td>Related-party deals</td><td>Audit-committee approval; big ones need a <b>shareholder vote in which related parties can't vote</b></td><td>Sec 188 + LODR Reg 23</td></tr>
+    <tr><td>Chair and CEO split</td><td>SEBI pushed it, then made it voluntary in 2022</td><td>SEBI</td></tr>
+  </table>
+  <p><b>Why the audit committee rules exist (QB B32):</b> independence and financial expertise let it challenge management's numbers, oversee auditors and approve related-party deals. These are exactly the failures at Satyam.</p>
+  <h4>How a related-party transaction is approved (QB B33, C5c)</h4>
+  <ol>
+    <li>Disclosed to the board and <b>approved by the audit committee</b> (only the independent directors on it vote)</li>
+    <li><b>Board approval</b>; interested directors (the promoter and relatives) must <b>not take part</b></li>
+    <li>If it is <b>material</b> (above ₹1,000 cr or 10% of turnover) or not on arm's-length terms: a <b>shareholder vote in which related parties cannot vote</b>, so the "majority of the minority" decides</li>
+  </ol>
+  <p>This is the <b>main legal defence against tunnelling</b>: the people who would benefit can't approve the deal; the minority can block it.</p>
+  <h4>Board committees</h4>
+  <p><b>Audit</b> (financial reporting, auditors, internal controls, related-party approval) · <b>Nomination & remuneration</b> (picks directors and senior managers and decides their pay, so the CEO can't set their own) · <b>Stakeholders' relationship</b> (investor complaints) · <b>Risk management</b> · <b>CSR</b>.</p>
+  <h4>Tricker's model: what boards do (1984) (QB C14a)</h4>
+  <div class="m2">
+    <div></div><div class="ax">Past & present</div><div class="ax">Future</div>
+    <div class="ax">Looking outward</div>
+    <div class="c g2"><b>Accountability</b>Report honestly to shareholders, regulators, society</div>
+    <div class="c g1"><b>Strategy formulation</b>Set the long-term direction with management</div>
+    <div class="ax">Looking inward</div>
+    <div class="c g3"><b>Monitoring & supervision</b>Supervise management's performance and controls</div>
+    <div class="c g4"><b>Policy-making</b>Set rules, values and risk appetite</div>
+  </div>
+  <p>Two axes: <b>time</b> (past/present vs future) and <b>direction</b> (inward vs outward). Top row = conformance + performance outward; many Indian boards spend too much time on compliance and too little on strategy.</p>
+  <h4>What makes a board effective (QB C14b)</h4>
+  <ol>
+    <li><b>Real independence</b>: directors who can say no</li>
+    <li><b>The right mix of skills</b> (finance, industry, technology, risk, law), shown in a skills matrix</li>
+    <li><b>Good information</b>: papers on time, honest data, access to managers below the CEO</li>
+    <li><b>A culture of challenge</b>: questions welcome, dissent recorded in the minutes</li>
+    <li><b>Regular self-evaluation</b></li>
+  </ol>
+  <p><b>Which can no regulation create?</b> The <b>culture of challenge</b> (and real independence of mind). Satyam's board met every rule on paper.</p>
+  <p class="muted"><b>Proxy advisory firms</b> (IiAS, InGovern, SES in India) study shareholder resolutions and recommend to institutional investors how to vote. They are regulated by SEBI as research analysts.</p>
+</section>
+
+<section class="topic" id="cases-gov">
+  <h3>Case: Satyam (2009) and Tata vs Mistry (2016–21) <span class="tag ppt">PPT</span></h3>
+  <div class="box eg"><b class="t">Satyam: "riding a tiger"</b>
+  Dec 2008: the board approved buying Raju-family firms (Maytas) for $1.6B; investors revolted and the deal was dropped within a day. Independent directors resigned. On <b>7 Jan 2009</b> B. Ramalinga Raju confessed that about <b>₹5,040 crore</b> of reported cash never existed. Tech Mahindra bought the company; Raju was convicted in 2015.<br>
+  <b>Where the chain broke:</b> Board: approved a related-party deal (failed) · Independent directors: didn't challenge it (failed) · Auditors (PwC): didn't confirm cash with the banks (failed) · Shareholders: the institutional revolt worked · Regulators: acted late.<br>
+  <b>Result:</b> the Companies Act 2013 brought auditor rotation, stronger ID duties and class-action suits.</div>
+  <div class="box eg"><b class="t">Tata vs Cyrus Mistry</b>
+  Mistry became chairman of Tata Sons in Dec 2012. On <b>24 Oct 2016</b> the board removed him without prior notice. Tata Trusts own about 66% of Tata Sons; the Mistry family (Shapoorji Pallonji) about 18%. Mistry alleged oppression of minority shareholders and mismanagement.<br>
+  NCLT dismissed his petition (July 2018) → <b>NCLAT reinstated him</b> (Dec 2019) → the <b>Supreme Court ruled for Tata Sons (Mar 2021)</b>: removal was a valid use of majority power, with no oppression. N. Chandrasekaran became chairman (2017).<br>
+  <b>Reasons speculated:</b> the Tata Power–Welspun deal (₹9,249 cr) not discussed with Tata Sons directors · the Tata–DoCoMo JV exit dispute · conflict of interest (Shapoorji Pallonji, Mistry's family firm).<br>
+  <b>The governance question:</b> when one owner holds two-thirds, is the board an independent check or the owner's instrument? It was legal, but it raised the issue of minority-shareholder protection (the 10% threshold for oppression cases; weighted voting and independent representation were suggested as reforms).</div>
+</section>
+
+<section class="topic" id="ethics">
+  <h3>Ethics, Carroll's pyramid & CSR <span class="tag ppt">PPT</span><span class="tag qb">QB B34, B35, C6a, D1</span></h3>
+  <table>
+    <tr><th>Shareholder primacy: Milton Friedman (1970)</th><th>Stakeholder theory: R. Edward Freeman (1984)</th></tr>
+    <tr><td>"The social responsibility of business is to increase its profits", <b>within the rules of the game, without deception or fraud</b>. Spending owners' money on social goals is a tax on them; society's goals are the government's job.</td><td>A company must create value for <b>everyone who affects or is affected by it</b>: employees, customers, suppliers, communities, the environment and shareholders. Long-term success depends on all these relationships.</td></tr>
+  </table>
+  <h4>Carroll's Pyramid of CSR (1991): learn it bottom to top</h4>
+  <div class="pyr">
+    <div style="width:40%;background:var(--green-soft)"><b>4. Philanthropic</b>: be a good corporate citizen <i>(desired)</i></div>
+    <div style="width:60%;background:var(--blue-soft)"><b>3. Ethical</b>: do what is right, fair and just, even when not required <i>(expected)</i></div>
+    <div style="width:80%;background:var(--amber-soft)"><b>2. Legal</b>: obey the law <i>(required)</i></div>
+    <div style="width:100%;background:var(--red-soft)"><b>1. Economic</b>: be profitable, the foundation <i>(required)</i></div>
+  </div>
+  <p><b>Key point:</b> all four layers matter. <b>Philanthropy on top cannot make up for cracks below.</b> VW chased the economic layer by breaking the legal and ethical layers. Shakti Agro (QB C6): economic ✓, legal ✓ (all permits), <b>ethical ✗</b> (drying up the villages' wells), philanthropic ✓ (school, health camp), so the pyramid is cracked at the ethical layer.</p>
+  <h4>India's mandatory CSR (Companies Act 2013, Section 135)</h4>
+  <ul>
+    <li>Applies if, in the previous year, <b>net worth ≥ ₹500 cr OR turnover ≥ ₹1,000 cr OR net profit ≥ ₹5 cr</b></li>
+    <li>Must spend <b>2% of average net profit of the last 3 financial years</b></li>
+    <li>A board <b>CSR committee</b> oversees it (at least 3 directors, at least 1 independent; not needed if the obligation is ≤ ₹50 lakh)</li>
+    <li><b>Unspent amount for an ongoing project</b> → move it to an "Unspent CSR Account" within 30 days of year-end and spend it within 3 years; otherwise it goes to a Schedule VII fund (e.g. PM's fund). Unspent amounts <b>not</b> for an ongoing project → transfer to a Schedule VII fund within 6 months.</li>
+  </ul>
+  <p>India was the <b>first country to make CSR spending mandatory</b> by law.</p>
+  <table>
+    <tr><th>For mandating CSR (QB B35)</th><th>Against</th></tr>
+    <tr><td>Channels private money into education, health and environment; makes firms think about society; creates accountability</td><td>Turns responsibility into a compliance checkbox; it is like an extra 2% tax; firms may choose easy projects, or greenwash</td></tr>
+  </table>
+  <h4>Quick ethical tests</h4>
+  <p>1 <b>Legality</b> (legal everywhere we sell?) · 2 <b>Newspaper test</b> (OK on tomorrow's front page?) · 3 <b>Stakeholder test</b> (who is harmed; would they agree?) · 4 <b>Reversibility</b> (would I accept it if it were done to me?) · 5 <b>Long-term test</b> (does it build or destroy trust over 10 years?)</p>
+  <div class="box eg"><b class="t">Volkswagen "Dieselgate" (2015)</b>VW marketed "clean diesel". In 2014 West Virginia University researchers found real-road emissions far higher than lab tests. On 18 Sep 2015 the US EPA revealed a "<b>defeat device</b>": software that detected tests and cheated. About <b>11 million cars</b> were affected; CEO Winterkorn resigned; total cost over <b>$30 billion</b>. Causes: impossible targets, a culture of fear (bad news didn't travel up), a weak insider board (families, a state government, unions). Outsiders found it, not internal audit. It fails all 5 ethical tests and is greenwashing taken to the level of fraud.</div>
+</section>
+
+<section class="topic" id="esg">
+  <h3>ESG, BRSR, materiality & greenwashing <span class="tag ppt">PPT</span><span class="tag qb">QB A41, A42, B36, C6</span></h3>
+  <table>
+    <tr><th>E: Environmental</th><th>S: Social</th><th>G: Governance</th></tr>
+    <tr><td>Emissions, energy, water, waste, biodiversity, climate risk</td><td>Employees, safety, human rights, customers, communities, supply chain</td><td>Board independence, ethics, pay, transparency, anti-corruption</td></tr>
+  </table>
+  <div class="box key"><b class="t">"In ESG, the G comes first" (QB B36)</b>Without honest boards, data and controls, the E and S numbers can't be trusted. VW scored well on environmental ratings before the scandal; its governance and culture were the weak point. Satyam's numbers were fake because governance failed.</div>
+  <p><b>BRSR = Business Responsibility and Sustainability Report.</b> Mandatory for the <b>top 1,000 listed companies by market capitalisation</b> from FY 2022–23 (SEBI). It reports on <b>9 principles</b> of responsible business (NGRBC). <b>BRSR Core</b> = a shorter set of key ESG metrics (emissions, water, waste, workforce) with <b>external assurance</b> phased in for the largest companies.</p>
+  <p><b>Vigil mechanism:</b> listed companies must run a whistle-blower system, overseen by the audit committee.</p>
+  <h4>Materiality matrix: which ESG issues reach the board</h4>
+  <div class="m2">
+    <div></div><div class="ax">Low impact on business</div><div class="ax">High impact on business</div>
+    <div class="ax">High concern to stakeholders</div>
+    <div class="c g3"><b>Watch</b>Engage and disclose</div>
+    <div class="c g4"><b>Act now</b>Board-level priority</div>
+    <div class="ax">Low concern</div>
+    <div class="c g2"><b>Low priority</b>Monitor occasionally</div>
+    <div class="c g1"><b>Manage</b>Manage the business risk</div>
+  </div>
+  <p><b>Shila Cement activity:</b> likely "act now" = carbon emissions, dust and air quality, <b>groundwater use</b> (KPI: litres of groundwater per tonne of cement), quarry safety (KPI: lost-time injury rate), bribery risk (KPI: % of licences audited, anti-bribery training).</p>
+  <div class="box warn"><b class="t">Greenwashing (QB A42)</b>Making misleading claims about how environmentally friendly a company or product is. <b>Warning signs:</b> vague words ("eco-friendly", "natural") with no data · one small green product hiding a large polluting business · targets with no plan or deadline · green images instead of evidence · no third-party verification.</div>
+</section>
+
+<!-- ===================== PRACTICE ===================== -->
+<h2 class="unit" id="practice">Practice: Numericals & Cases<small>No calculator in the exam, so the numbers are always friendly. Show your working: a correct method earns most of the marks.</small></h2>
+
+<section class="topic" id="formulas">
+  <h3>📐 Formula sheet (one page)</h3>
+  <div class="formula">BREAK-EVEN VOLUME      = Fixed cost ÷ (Price − Variable cost per unit)
+CONTRIBUTION / unit     = Price − Variable cost
+PROFIT                  = Units × (Price − VC) − Fixed cost
+CAPACITY UTILISATION    = Output ÷ Capacity × 100
+PAYBACK PERIOD          = One-time cost ÷ Annual saving
+MAKE-OR-BUY break-even  = Fixed cost (make) ÷ (Buy price − Make VC)
+   → demand ABOVE break-even: MAKE is cheaper; BELOW: BUY is cheaper
+
+RELATIVE MARKET SHARE   = Your share ÷ Largest rival's share   (>1 = high)
+GE WEIGHTED SCORE       = Σ (weight × score); weights add to 1.0
+   bands: High 3.67–5 · Medium 2.34–3.66 · Low 1–2.33
+
+CURRENT RATIO           = Current assets ÷ Current liabilities
+INTEREST COVERAGE       = EBIT ÷ Interest       (<1 for 3 yrs = zombie)
+DEBT / EBITDA           = Total debt ÷ EBITDA   (>5–6× = danger)
+CASH RUNWAY (months)    = Cash ÷ Monthly net burn
+ALTMAN Z = 1.2·WC/TA + 1.4·RE/TA + 3.3·EBIT/TA + 0.6·MVE/TL + 1.0·Sales/TA
+   <1.81 distress · 1.81–2.99 grey · >2.99 safe
+
+HAIRCUT %               = (Owed − Recovered) ÷ Owed × 100
+NET GAIN of resolution  = NPV of resolution plan − Liquidation value
+DEBT REDUCTION %        = Debt removed ÷ Original debt × 100
+CSR SPEND               = 2% × average net profit of the last 3 years
+INDEPENDENT DIRECTORS   = ⌈board ÷ 3⌉ normally; ⌈board ÷ 2⌉ if the chair is executive/promoter
+AUDIT COMMITTEE IDs     = ⌈members × 2/3⌉
+LAYERS                  ≈ log(employees) ÷ log(span)</div>
+  <div class="box tip"><b class="t">Waterfall method for liquidation sums</b>Start with the realised value → subtract process costs → pay workmen (24 months) + secured creditors <b>together</b> → other employees → unsecured financial creditors → government + leftover secured → others → preference → equity. Stop when the money runs out. Whoever is partly paid gets the leftover; everyone below gets ₹0.</div>
+</section>
+
+<section class="topic" id="quiz4">
+  <h3>📝 Minor Quiz 4 – Set B: all 30 solved <span class="tag hot">Same style will come</span></h3>
+  <p class="muted">Click "Answer" to check yourself. Try each one first.</p>
+
+  <div class="q"><div class="qq">Q1. Plant 1 (FC $10M, capacity 500k t), Plant 2 (FC $8M, capacity 400k t), both at 50% (250k + 200k). All output consolidated into Plant 1 (450k t). Plant 1's new utilisation?</div><div class="opts">A) 90% B) 85% C) 95% D) 80%</div>
+  <details><summary>Answer</summary><div class="ans"><b>A) 90%</b>: 450k ÷ 500k = 0.90. (Bonus: fixed cost falls from $18M to $10M.)</div></details></div>
+
+  <div class="q"><div class="qq">Q2. Maximum time limit for completing CIRP under IBC, including litigation?</div><div class="opts">A) 330 days B) 365 C) 180 D) 270</div>
+  <details><summary>Answer</summary><div class="ans"><b>A) 330 days</b> (180 + 90 extension = 270, with an outer limit of 330 including litigation).</div></details></div>
+
+  <div class="q"><div class="qq">Q3. Bharat Motors: 4 plants, capacity 300,000 cars/yr, output 200,000. Overall utilisation?</div><div class="opts">A) 60% B) 75% C) 70% D) 66.67%</div>
+  <details><summary>Answer</summary><div class="ans"><b>D) 66.67%</b>: 200 ÷ 300 = 2/3.</div></details></div>
+
+  <div class="q"><div class="qq">Q4. Under the IBC liquidation waterfall, who is paid LAST?</div><div class="opts">A) Unsecured financial creditors B) Equity shareholders C) Preference shareholders D) Government dues</div>
+  <details><summary>Answer</summary><div class="ans"><b>B) Equity shareholders</b>: owners are residual claimants.</div></details></div>
+
+  <div class="q"><div class="qq">Q5. Which is a PRIMARY activity in Porter's value chain?</div><div class="opts">A) Inbound logistics B) Procurement C) Technology development D) HRM</div>
+  <details><summary>Answer</summary><div class="ans"><b>A) Inbound logistics</b>. The other three are support activities.</div></details></div>
+
+  <div class="q"><div class="qq">Q6. Smartphones SBU: Industry attractiveness 3.5 (Medium), Business strength 4.2 (High). GE zone?</div><div class="opts">A) Selective growth B) Harvest/Divest C) Invest/Grow (Protect/Hold) D) Liquidation</div>
+  <details><summary>Answer</summary><div class="ans"><b>C) Invest / Grow (Protect / Hold)</b>. Medium attractiveness + high strength is a green cell.</div></details></div>
+
+  <div class="q"><div class="qq">Q7. Make: FC $2M + $15/unit. Buy: $20/unit. Break-even volume where outsourcing becomes costlier?</div><div class="opts">A) 300,000 B) 400,000 C) 250,000 D) 500,000</div>
+  <details><summary>Answer</summary><div class="ans"><b>B) 400,000 units</b>: 2,000,000 + 15Q = 20Q → 5Q = 2,000,000 → Q = 400,000. Above this, buying costs more than making.</div></details></div>
+
+  <div class="q"><div class="qq">Q8. GE attractiveness weights: Growth 40%, Margin 30%, Size 20%, Barriers 10%. Scores: 5, 4, 3, 2. Weighted score?</div><div class="opts">A) 4.00 B) 3.80 C) 4.50 D) 4.10</div>
+  <details><summary>Answer</summary><div class="ans"><b>A) 4.00</b>: 0.4×5 + 0.3×4 + 0.2×3 + 0.1×2 = 2.0 + 1.2 + 0.6 + 0.2 = 4.0 (High).</div></details></div>
+
+  <div class="q"><div class="qq">Q9. Liquidation: assets ₹500 cr. Process costs 20, workmen (24 months) 80, secured 300, unsecured financial 150. How much do unsecured creditors get?</div><div class="opts">A) ₹0 B) ₹100 cr C) ₹50 cr D) ₹150 cr</div>
+  <details><summary>Answer</summary><div class="ans"><b>B) ₹100 crore</b>: 500 − 20 = 480 → workmen + secured together = 80 + 300 = 380 → 480 − 380 = <b>100</b> left for unsecured financial creditors (who are owed 150).</div></details></div>
+
+  <div class="q"><div class="qq">Q10. Exiting non-core activities to focus on the core value chain is driven by which principle?</div><div class="opts">A) Refocusing B) Regulatory arbitrage C) Conglomerate premium D) Capacity overexpansion</div>
+  <details><summary>Answer</summary><div class="ans"><b>A) Refocusing</b> (strategic restructuring: back to the core).</div></details></div>
+
+  <div class="q"><div class="qq">Q11. Adjudicating authority for corporate insolvency under IBC?</div><div class="opts">A) RBI B) DRT C) NCLT D) High Court</div>
+  <details><summary>Answer</summary><div class="ans"><b>C) NCLT</b>. DRT handles individual and partnership insolvency, not companies.</div></details></div>
+
+  <div class="q"><div class="qq">Q12. Resolution plan pays ₹450 cr over 3 years (NPV ₹380 cr); liquidation value ₹280 cr. Net economic gain of accepting the plan?</div><div class="opts">A) ₹170 cr B) ₹120 cr C) ₹100 cr D) ₹70 cr</div>
+  <details><summary>Answer</summary><div class="ans"><b>C) ₹100 crore</b>: use the NPV, not the nominal amount. 380 − 280 = 100. (Trap: 450 − 280 = 170.)</div></details></div>
+
+  <div class="q"><div class="qq">Q13. Minimum default to file for CIRP under Section 4 (post-2020)?</div><div class="opts">A) ₹1 crore B) ₹10 lakh C) ₹5 crore D) ₹1 lakh</div>
+  <details><summary>Answer</summary><div class="ans"><b>A) ₹1 crore</b> (raised from ₹1 lakh in March 2020).</div></details></div>
+
+  <div class="q"><div class="qq">Q14. Company X share 15%; the largest competitor holds 45%. Relative market share?</div><div class="opts">A) 0.15× B) 0.33× C) 0.45× D) 3.00×</div>
+  <details><summary>Answer</summary><div class="ans"><b>B) 0.33×</b>: 15 ÷ 45 = 1/3.</div></details></div>
+
+  <div class="q"><div class="qq">Q15. SBU with high cash flow, relative share 2.5×, industry growing at only 3%. BCG class?</div><div class="opts">A) Star B) Dog C) Cash cow D) Question mark</div>
+  <details><summary>Answer</summary><div class="ans"><b>C) Cash cow</b>: high share, low growth.</div></details></div>
+
+  <div class="q"><div class="qq">Q16. Revenue $100M, opex $80M. Primary activities 60% ($48M), support 40% ($32M). Primary costs cut by 10%. New net profit?</div><div class="opts">A) $24.8M B) $23.2M C) $28.0M D) $20.0M</div>
+  <details><summary>Answer</summary><div class="ans"><b>A) $24.8M</b>: saving = 10% × 48 = 4.8 → costs = 80 − 4.8 = 75.2 → profit = 100 − 75.2 = 24.8.</div></details></div>
+
+  <div class="q"><div class="qq">Q17. EV SBU: attractiveness 4.6 (High), strength 2.1 (Low). GE prescription?</div><div class="opts">A) Divest immediately B) Cash cow harvesting C) Protect/Hold D) Selective investment / double down or exit</div>
+  <details><summary>Answer</summary><div class="ans"><b>D) Selective investment: double down or exit</b>. High attractiveness + low strength is a yellow cell.</div></details></div>
+
+  <div class="q"><div class="qq">Q18. "Under no circumstances may leftover raw ingredients from the prior day be served" is a:</div><div class="opts">A) Program B) Tactic C) Policy D) Mission</div>
+  <details><summary>Answer</summary><div class="ans"><b>C) Policy</b>: a standing guideline, a boundary.</div></details></div>
+
+  <div class="q"><div class="qq">Q19. GE strength weights: Share 35%, Brand 30%, Tech 20%, Margin 15%. Scores: 2, 2, 3, 1. Weighted strength?</div><div class="opts">A) 2.25 B) 1.85 C) 2.05 D) 2.50</div>
+  <details><summary>Answer</summary><div class="ans"><b>C) 2.05</b>: 0.35×2 + 0.30×2 + 0.20×3 + 0.15×1 = 0.70 + 0.60 + 0.60 + 0.15 = 2.05 (Low).</div></details></div>
+
+  <div class="q"><div class="qq">Q20. ₹500 cr debt. Promoters inject ₹50 cr fresh equity; lenders take a ₹150 cr haircut. % debt reduction?</div><div class="opts">A) 30% B) 20% C) 25% D) 40%</div>
+  <details><summary>Answer</summary><div class="ans"><b>D) 40%</b> (most likely key): in a restructuring the promoter's fresh equity is used to repay lenders, so debt falls by 150 (haircut) + 50 (repaid) = 200 → 200 ÷ 500 = 40%.<br><i>Note:</i> if a question says the equity is <u>not</u> used for repayment, only the haircut counts: 150 ÷ 500 = 30%. Read the wording carefully.</div></details></div>
+
+  <div class="q"><div class="qq">Q21. A completely new product line in an entirely new, unfamiliar market (Ansoff)?</div><div class="opts">A) Market penetration B) Product development C) Diversification D) Market development</div>
+  <details><summary>Answer</summary><div class="ans"><b>C) Diversification</b>.</div></details></div>
+
+  <div class="q"><div class="qq">Q22. Same liquidation as Q9. What haircut do unsecured financial creditors suffer?</div><div class="opts">A) 66.67% B) 33.33% C) 25% D) 50%</div>
+  <details><summary>Answer</summary><div class="ans"><b>B) 33.33%</b>: owed 150, received 100 → (150 − 100) ÷ 150 = 1/3.</div></details></div>
+
+  <div class="q"><div class="qq">Q23. Which three are the "Hard S's" in McKinsey 7S?</div><div class="opts">A) Strategy, Structure, Systems B) Shared values, Style, Staff C) Skills, Strategy, Staff D) Systems, Skills, Style</div>
+  <details><summary>Answer</summary><div class="ans"><b>A) Strategy, Structure, Systems</b>.</div></details></div>
+
+  <div class="q"><div class="qq">Q24. Make (FC $2M, VC $15) or buy ($20)? Expected demand 600,000 units.</div><div class="opts">A) Buy because FC is zero B) Make: saves $1,000,000 C) Neutral D) Buy: saves $1,000,000</div>
+  <details><summary>Answer</summary><div class="ans"><b>B) Make in-house, saves $1,000,000</b>: Make = 2M + 15×600k = 2M + 9M = $11M. Buy = 20×600k = $12M. 600k is above the 400k break-even, so make.</div></details></div>
+
+  <div class="q"><div class="qq">Q25. An 8-week promotional campaign, "Friday Combo Week", is a:</div><div class="opts">A) Policy B) Core competency C) Mission D) Program</div>
+  <details><summary>Answer</summary><div class="ans"><b>D) Program</b>: time-bound, with a start and an end.</div></details></div>
+
+  <div class="q"><div class="qq">Q26. Which pillar focuses on selling loss-making divisions, demergers, spin-offs and refocusing on core competencies?</div><div class="opts">A) Financial B) Operational C) Governance D) Strategic</div>
+  <details><summary>Answer</summary><div class="ans"><b>D) Strategic restructuring</b>.</div></details></div>
+
+  <div class="q"><div class="qq">Q27. Which value-chain support activity covers recruiting, hiring, training, development and pay?</div><div class="opts">A) Procurement B) Technology development C) Firm infrastructure D) HRM</div>
+  <details><summary>Answer</summary><div class="ans"><b>D) Human Resource Management</b>.</div></details></div>
+
+  <div class="q"><div class="qq">Q28. Same beverages, exported to new markets in Southeast Asia (Ansoff)?</div><div class="opts">A) Unrelated diversification B) Market penetration C) Product development D) Market development</div>
+  <details><summary>Answer</summary><div class="ans"><b>D) Market development</b>: same product, new market.</div></details></div>
+
+  <div class="q"><div class="qq">Q29. Which pillar focuses on rightsizing the workforce, consolidating plants and optimising supply chains?</div><div class="opts">A) Strategic B) Financial C) Operational D) Organisational</div>
+  <details><summary>Answer</summary><div class="ans"><b>C) Operational restructuring</b>.</div></details></div>
+
+  <div class="q"><div class="qq">Q30. Company D owes Bank A ₹300 cr (secured) and Bank B ₹200 cr (unsecured). Liquidation value ₹180 cr after costs. Bank A has an exclusive charge over assets worth ₹150 cr. How much does Bank B get?</div><div class="opts">A) ₹0 B) ₹20 cr C) ₹30 cr D) ₹50 cr</div>
+  <details><summary>Answer</summary><div class="ans"><b>C) ₹30 crore</b>: Bank A takes its secured assets (₹150 cr). The remaining 180 − 150 = ₹30 cr goes to Bank B. Bank A's unpaid ₹150 cr ranks lower in the waterfall (with government dues, below unsecured financial creditors).</div></details></div>
+</section>
+
+<section class="topic" id="qbd">
+  <h3>📝 Question bank Section D: solved</h3>
+
+  <div class="q"><div class="qq">D1. Net profits for the last 3 years: ₹100 cr, ₹140 cr, ₹120 cr. Minimum CSR spend? What if some is unspent for an ongoing project?</div>
+  <details><summary>Answer</summary><div class="ans">Average = (100 + 140 + 120) ÷ 3 = 360 ÷ 3 = ₹120 cr → 2% × 120 = <b>₹2.4 crore</b>.<br>Unspent for an <b>ongoing project</b>: transfer it to a special <b>Unspent CSR Account</b> within 30 days of the year-end and spend it within the <b>next 3 financial years</b>; anything still unspent then goes to a Schedule VII fund (e.g. the PM's National Relief Fund).</div></details></div>
+
+  <div class="q"><div class="qq">D2. Board of 8. The chair is also MD and promoter. Minimum independent directors? What if the chair is non-executive and not a promoter?</div>
+  <details><summary>Answer</summary><div class="ans">Chair is executive/promoter → at least <b>half</b> → 8 ÷ 2 = <b>4</b>.<br>Chair is non-executive, non-promoter → at least <b>one-third</b> → 8 ÷ 3 = 2.67 → round up to <b>3</b>.</div></details></div>
+
+  <div class="q"><div class="qq">D3. Audit committee of 6. Minimum independent members? Who chairs it? One qualification?</div>
+  <details><summary>Answer</summary><div class="ans">Two-thirds of 6 = <b>4 independent directors</b>. It must be <b>chaired by an independent director</b>. All members must be financially literate, and <b>at least one must have accounting or related financial management expertise</b> (e.g. a CA).</div></details></div>
+
+  <div class="q"><div class="qq">D4. Debt ₹800 cr, EBITDA ₹100 cr. Debt/EBITDA? Then ₹300 cr is converted into equity and EBITDA rises to ₹125 cr. New ratio? Out of danger?</div>
+  <details><summary>Answer</summary><div class="ans">Before: 800 ÷ 100 = <b>8×</b> (danger, above 5–6×). After: (800 − 300) ÷ 125 = 500 ÷ 125 = <b>4×</b>.<br>Comment: much healthier and below the 5–6× danger zone, but <b>not fully out of danger</b> until the higher EBITDA is sustained and interest is comfortably covered.</div></details></div>
+
+  <div class="q"><div class="qq">D5. Plant fixed costs ₹60 cr/yr; contribution ₹1,500/tonne. Break-even? Demand 350,000 t: stay open? What does high operating leverage mean?</div>
+  <details><summary>Answer</summary><div class="ans">BEV = 60,00,00,000 ÷ 1,500 = <b>4,00,000 tonnes</b>.<br>At 3,50,000 t: contribution = 3,50,000 × 1,500 = ₹52.5 cr &lt; ₹60 cr, a <b>loss of ₹7.5 cr</b>.<br><b>Decision:</b> in the short run, keep it open if the fixed costs can't be avoided by closing, because ₹52.5 cr of contribution still covers most of them. If demand stays below break-even, close or consolidate it (operational restructuring).<br><b>High operating leverage</b> = a high share of fixed costs, so profit swings sharply with volume. Below break-even, losses grow fast; above it, profits grow fast. Small changes in demand decide profit or loss.</div></details></div>
+
+  <div class="q"><div class="qq">D6. Z-scores of 1.4, 2.4, 3.6: classify and give the lender's action.</div>
+  <details><summary>Answer</summary><div class="ans">1.4 → <b>Distress</b>: no new loans, demand collateral, restructure or recover, consider IBC.<br>2.4 → <b>Grey</b>: lend cautiously with tight covenants and watch the 3-year trend.<br>3.6 → <b>Safe</b>: normal lending terms.</div></details></div>
+
+  <div class="q"><div class="qq">D7. Classify using Ansoff: (i) Amul new ice-cream flavour for existing customers (ii) IndiGo new international routes (iii) steel company buys a hotel chain (iv) soap maker doubles ads in existing states (v) Bengaluru food app launches in Sri Lanka</div>
+  <details><summary>Answer</summary><div class="ans">(i) Product development (ii) Market development (iii) Unrelated diversification (iv) Market penetration (v) Market development.</div></details></div>
+
+  <div class="q"><div class="qq">D8. Order under Section 53: unsecured financial creditors; insolvency costs; equity; workmen's dues (24 months); government dues. Why does equity rank where it does?</div>
+  <details><summary>Answer</summary><div class="ans">1 Insolvency resolution process costs → 2 Workmen's dues (24 months) → 3 Unsecured financial creditors → 4 Government dues → 5 Equity shareholders.<br>Equity is last because shareholders are <b>owners and residual claimants</b>: they get the upside in good times, so they bear losses first.</div></details></div>
+</section>
+
+<section class="topic" id="extra">
+  <h3>📝 Extra numerical practice (same style)</h3>
+
+  <div class="q"><div class="qq">E1. Price ₹500, VC ₹300, fixed costs ₹10,00,000. Break-even quantity? (Quiz 1)</div>
+  <details><summary>Answer</summary><div class="ans">10,00,000 ÷ (500 − 300) = <b>5,000 units</b>.</div></details></div>
+
+  <div class="q"><div class="qq">E2. Sells 10,000 units at ₹200; VC ₹120; FC ₹4,00,000. Net profit? (Quiz 1)</div>
+  <details><summary>Answer</summary><div class="ans">10,000 × 80 − 4,00,000 = 8,00,000 − 4,00,000 = <b>₹4,00,000</b>.</div></details></div>
+
+  <div class="q"><div class="qq">E3. Momo cart: fixed cost ₹30,000/month, price ₹80, food cost 40%. Plates needed per month and per day to break even?</div>
+  <details><summary>Answer</summary><div class="ans">Contribution = 80 − 32 = ₹48 → 30,000 ÷ 48 = <b>625 plates/month ≈ 21/day</b>.</div></details></div>
+
+  <div class="q"><div class="qq">E4. Bharat Motors (class activity): price ₹5 lakh; 200,000 cars. Pune: cap 100k, output 60k, FC ₹700 cr, VC ₹3.4 lakh · Chennai: 80k/50k, ₹600 cr, ₹3.3 lakh · Kanpur (old): 60k/30k, ₹550 cr, ₹3.9 lakh · Gurugram: 60k/60k, ₹450 cr, ₹3.6 lakh. Close one plant (closure costs ₹400 cr). Which one? New profit? Payback?</div>
+  <details><summary>Answer</summary><div class="ans">Today: revenue ₹10,000 cr; VC = 2,040 + 1,650 + 1,170 + 2,160 = ₹7,020 cr; FC ₹2,300 cr → profit <b>₹680 cr</b>.<br>Close <b>Kanpur</b> (old, highest VC) and move its 30k cars to Pune (which has 40k spare). VC = 90k × 3.4 + 50k × 3.3 + 60k × 3.6 = 3,060 + 1,650 + 2,160 = ₹6,870 cr; FC = 2,300 − 550 = ₹1,750 cr → profit = 10,000 − 6,870 − 1,750 = <b>₹1,380 cr</b> (up about ₹700 cr a year).<br>Payback = 400 ÷ 700 ≈ <b>0.57 years (about 7 months)</b>. Utilisation goes from 67% to 200/240 = 83%.</div></details></div>
+
+  <div class="q"><div class="qq">E5. Liquidation: assets ₹400 cr. Costs 30, workmen (24 months) 50, secured 250, other employees 20, unsecured financial 100, government dues 40. Who gets what?</div>
+  <details><summary>Answer</summary><div class="ans">400 − 30 = 370 → workmen + secured (300) → 70 left → other employees 20 → 50 left → unsecured financial get <b>₹50 cr of 100 (a 50% haircut)</b> → government ₹0 → equity ₹0.</div></details></div>
+
+  <div class="q"><div class="qq">E6. A bank is owed ₹800 cr and recovers ₹200 cr. Haircut?</div>
+  <details><summary>Answer</summary><div class="ans">(800 − 200) ÷ 800 = <b>75%</b>.</div></details></div>
+
+  <div class="q"><div class="qq">E7. You are the market leader with a 30% share; the next biggest rival has 12%. Relative market share? Market growing at 15%. BCG box?</div>
+  <details><summary>Answer</summary><div class="ans">30 ÷ 12 = <b>2.5×</b> (high), with high growth → <b>Star</b>.</div></details></div>
+
+  <div class="q"><div class="qq">E8. GE weights 0.5, 0.3, 0.2; scores 4, 3, 2. Score and category?</div>
+  <details><summary>Answer</summary><div class="ans">2.0 + 0.9 + 0.4 = <b>3.3 → Medium</b>.</div></details></div>
+
+  <div class="q"><div class="qq">E9. EBIT ₹60 cr, interest ₹80 cr for 3 years running. What is this company called?</div>
+  <details><summary>Answer</summary><div class="ans">Coverage = 0.75× (below 1 for 3 years) → <b>zombie company</b>, a solvency signal.</div></details></div>
+
+  <div class="q"><div class="qq">E10. Current assets ₹120 cr, current liabilities ₹150 cr; cash ₹18 cr, monthly burn ₹2 cr. Current ratio and runway?</div>
+  <details><summary>Answer</summary><div class="ans">Current ratio = 0.8 (liquidity warning, below 1). Runway = 18 ÷ 2 = <b>9 months</b>.</div></details></div>
+
+  <div class="q"><div class="qq">E11. Board of 9 with a promoter chairperson. Minimum independent directors? Audit committee of 3: how many independent?</div>
+  <details><summary>Answer</summary><div class="ans">Half of 9 = 4.5 → <b>5</b>. Audit committee: 2/3 × 3 = <b>2</b>, chaired by an ID.</div></details></div>
+
+  <div class="q"><div class="qq">E12. Net profits ₹50 cr, ₹70 cr, ₹90 cr. CSR obligation?</div>
+  <details><summary>Answer</summary><div class="ans">Average ₹70 cr × 2% = <b>₹1.4 cr</b>.</div></details></div>
+
+  <div class="q"><div class="qq">E13. Z-score: TA 800, WC 40, RE 60, EBIT 48, MVE 300, TL 500, Sales 1,100.</div>
+  <details><summary>Answer</summary><div class="ans">1.2(0.05) + 1.4(0.075) + 3.3(0.06) + 0.6(0.6) + 1.0(1.375) = 0.06 + 0.105 + 0.198 + 0.36 + 1.375 ≈ <b>2.10 → Grey zone</b>.</div></details></div>
+
+  <div class="q"><div class="qq">E14. Debt ₹1,000 cr at 10%; the business earns ₹80 cr (EBIT). Lenders swap ₹600 cr for equity. Interest coverage before and after?</div>
+  <details><summary>Answer</summary><div class="ans">Before: 80 ÷ 100 = <b>0.8×</b>. After: debt 400 → interest 40 → 80 ÷ 40 = <b>2×</b>.</div></details></div>
+
+  <div class="q"><div class="qq">E15. Nissan: purchased parts are 60% of total cost; purchasing costs are cut by 20%. Cut in total cost?</div>
+  <details><summary>Answer</summary><div class="ans">60% × 20% = <b>12%</b> of total cost.</div></details></div>
+
+  <div class="q"><div class="qq">E16. 8,000 employees. Layers with a span of 8 vs a span of 20?</div>
+  <details><summary>Answer</summary><div class="ans">8⁴ = 4,096 &lt; 8,000 → about <b>5 layers</b>. 20³ = 8,000 → about <b>3 layers</b>.</div></details></div>
+</section>
+
+<section class="topic" id="casec">
+  <h3>🧩 Part C: how to answer + model answers</h3>
+  <div class="box tip"><b class="t">Template for any case part</b>1) Name the concept with the <b>correct term</b> · 2) Apply it to the <b>facts in the case</b> (quote numbers) · 3) Give the reason · 4) End with a one-line <b>verdict / recommendation</b>. Label (a), (b), (c). About 20 minutes each.</div>
+
+  <details><summary>C1 GreenWheels Motors (growth strategies)</summary>
+  <p><b>(a)</b> Option 1, buying 60% of a battery maker = <b>backward vertical integration</b> (inorganic, by acquisition). Option 2, same scooters in Maharashtra, Gujarat and Delhi = <b>market development</b> (Ansoff). Option 3, a JV for a premium scooter for Indian customers = <b>joint venture</b> (inorganic) for <b>product development</b>.</p>
+  <p><b>(b)</b> Benefits of backward integration: 1) <b>secure supply</b>: no more late overseas deliveries 2) <b>cost control</b> over 40% of the cost and protection from price hikes; it captures the supplier's margin 3) <b>quality and technology control</b>, so it can design batteries for its scooters (it also reduces supplier power, Porter).</p>
+  <p><b>(c)</b> JVs fail due to: 1) different goals and control disputes between partners (Hero Honda) 2) culture clash and trust problems, e.g. a European partner unwilling to share technology; unclear exit terms (Tata–DoCoMo).</p>
+  <p class="muted">Verdict (if asked): Option 1 fixes the biggest risk (40% of cost from one supplier) and fits ₹60 cr; Option 2 gives the quickest visible growth within 2 years.</p></details>
+
+  <details><summary>C2 Deccan Textiles (liquidity vs solvency)</summary>
+  <p><b>(a)</b> At face value it is a <b>liquidity problem</b>: assets are still slightly more than liabilities (positive net worth) and it is short of cash <i>this month</i>. But the <b>acid test</b> ("if we injected cash today, would the problem return in 6 months?") says <b>yes</b>: interest already exceeds operating profit because the ₹400 cr unit runs at half capacity. So it is <b>sliding into a solvency crisis</b>, and cash alone won't fix it. Verdict: a liquidity crisis with structural solvency warning signs.</p>
+  <p><b>(b)</b> Warning signals: 1) <b>interest > operating profit</b>: coverage below 1, so the business can't service its debt 2) <b>suppliers moved to cash-on-delivery</b>: the trade no longer trusts it to pay 3) <b>auditor's going-concern doubt</b>: a professional sees a risk of failure 4) <b>two independent directors resigned</b>: insiders see governance or financial trouble.</p>
+  <p><b>(c)</b> First 90 days: 1) <b>build a 13-week cash forecast and freeze capex</b>, so you see exactly when cash runs out and stop the bleeding 2) <b>open talks with lenders</b> to reschedule or refinance the ₹400 cr loan (or swap some for equity) <b>and</b> fix utilisation of the new unit, or sell or lease it, because the debt structure is the root cause.</p></details>
+
+  <details><summary>C3 Bharat Appliances (divest / demerge / carve-out)</summary>
+  <p><b>(a)</b> Sell consumer electronics to a competitor = <b>divestiture</b>: the buyer owns it. Demerge industrial motors = <b>demerger</b>: existing shareholders own the new listed company in the same proportion. Sell 25% of motors through an IPO = <b>equity carve-out</b>: the parent keeps 75% and control; the public owns 25%.</p>
+  <p><b>(b)</b> <b>Divestiture</b> is the most effective for quick debt reduction. It is the only route that brings in a large cheque at once, <i>and</i> it removes the ₹500 cr investment the loss-making unit needs (a BCG dog or question mark). A demerger raises no cash; a carve-out raises only a minority stake's value. Verdict: divest consumer electronics first.</p>
+  <p><b>(c)</b> <b>Conglomerate discount:</b> investors can't value three unrelated businesses in one balance sheet; they fear cross-subsidy and capital being wasted. Restructuring <b>reduces</b> but may not <b>remove</b> it. The group also needs clear capital discipline, transparency and good governance.</p></details>
+
+  <details><summary>C4 Kaveri Cements (operational restructuring)</summary>
+  <p><b>(a)</b> <b>Genuine restructuring:</b> closing the oldest, least efficient plant (plant consolidation removes fixed cost and lifts utilisation) · renegotiating the 12 largest supplier contracts (procurement lever) · cutting the workforce by 15% (rightsizing to match demand that has fallen by a quarter; better targeted than spread across all plants). <b>Cost deferral:</b> deferring all maintenance for 18 months. It doesn't change the cost structure; it only postpones spending.</p>
+  <p><b>(b)</b> Risk: breakdowns, safety accidents, lower quality and output. In 3 years the company will face a <b>larger repair bill, unplanned downtime and possibly injuries</b>, losing more than it saved. "Cut the fat, not the muscle."</p>
+  <p><b>(c)</b> Stakeholders: 1) <b>employees and the union</b> (jobs) 2) the <b>local community and district administration</b> (the largest employer in the district) 3) <b>lenders and shareholders</b> (survival of the firm). On Mendelow's grid, the administration and union are high power and high interest (<b>manage closely</b>). Weigh them by closing the plant only if it is essential to survival, with a <b>phased closure, VRS and redeployment, retraining, and support for local suppliers</b>, and honest early communication. Lawful isn't enough; it must also be ethical (Carroll).</p></details>
+
+  <details><summary>C5 Nova Pharma (board independence & RPT)</summary>
+  <p><b>(a)</b> Directors: promoter (executive, ✗) · son (relative, ✗) · CFO (executive, ✗) · retired civil servant (<b>✓ independent</b>) · CA who audited the company until 2 years ago (✗, within the 3-year cooling-off) · chemistry professor (<b>✓ independent</b>) · family lawyer (✗, material relationship with the promoter) · bank nominee (✗, nominee directors are not independent). Only <b>2 of 8</b> are independent.</p>
+  <p><b>(b)</b> The chair is the promoter and executive, so <b>at least half</b> = 4 independent directors are needed. It has 2, so it does <b>not</b> meet the requirement.</p>
+  <p><b>(c)</b> The brother's company is a <b>related party</b>, and 18% above market price is <b>not arm's length</b>. Process: prior approval by the <b>audit committee</b> (independent members) → <b>board approval</b> with the promoter and son excluded → a <b>shareholder resolution</b> in which <b>related parties cannot vote</b>. This protects minorities because the people who benefit can't approve it, and the minority can block a deal that would <b>tunnel</b> about 18% extra value out to the promoter's family.</p></details>
+
+  <details><summary>C6 Shakti Agro Chemicals (Carroll, Mendelow, ESG)</summary>
+  <p><b>(a)</b> Carroll: <b>economic ✓</b> (operating profitably) · <b>legal ✓</b> (all permits, never prosecuted) · <b>ethical ✗ cracked</b>: it draws so much groundwater that the villages' wells dry early, harming the community even though it is legal · <b>philanthropic ✓</b> (school, health camp). Philanthropy on top can't make up for the ethical crack below.</p>
+  <p><b>(b)</b> <b>Villagers:</b> low power, high interest → <b>keep informed</b>. <b>District administration:</b> high power, medium-high interest → <b>keep satisfied, moving to manage closely</b>. Villagers' power can rise through <b>media coverage (already 2 articles), NGOs, courts or the NGT, political support, or organised protest</b>.</p>
+  <p><b>(c)</b> Material ESG issues + KPI: 1) <b>Groundwater use</b>: litres of groundwater per tonne of product; % of water recycled 2) <b>Community relations / impact on local water</b>: water level in nearby village wells; % of grievances resolved within 30 days 3) <b>Chemical waste and pollution</b>: hazardous waste per tonne; effluent quality tested against norms. (Worker safety, measured by lost-time injury frequency, is also acceptable.)</p></details>
+
+  <details><summary>Long answers C7–C14: what to cover</summary>
+  <ul>
+    <li><b>C7</b>: agency (Jensen & Meckling) vs principal–principal table + 3 mechanisms (IDs, RPT approval, audit committee/auditor rotation, class action) with their limits. <a href="#gov">See section</a></li>
+    <li><b>C8</b>: divest/demerge/carve-out table, divestiture best for cash + 3 reasons for the demerger value gain (investor clarity, focused management, capital allocation). <a href="#divest">See section</a></li>
+    <li><b>C9</b>: Ansoff 2×2 with Indian examples (Colgate, Haldiram's, Maggi, ITC) + why diversification is riskiest + 3 success conditions. <a href="#ansoff">See section</a></li>
+    <li><b>C10</b>: 5 turnaround stages + why implementation fails + what the board can do. <a href="#turnaround">See section</a></li>
+    <li><b>C11</b>: BSC 4 perspectives + cause-and-effect chain + two-wheeler KPIs. <a href="#bsc">See section</a></li>
+    <li><b>C12</b>: 6 CIRP steps (default ₹1 cr → NCLT, moratorium → IRP/RP → CoC → 66% vote → approval/liquidation; 330 days) + Section 53 waterfall. <a href="#ibc">See section</a></li>
+    <li><b>C13</b>: vertical (backward: Reliance, Tata Steel mines; forward: Tanishq stores, Amul parlours) + horizontal (Vodafone-Idea, Zomato–Uber Eats) + 4 risks. <a href="#integration">See section</a></li>
+    <li><b>C14</b>: Tricker's 4 roles and 2 axes + 5 effectiveness factors; culture of challenge can't be regulated. <a href="#board">See section</a></li>
+  </ul></details>
+</section>
+
+<section class="topic" id="terms">
+  <h3>📖 Terms of the day (can appear as MCQs or one-liners)</h3>
+  <table>
+    <tr><th>Term</th><th>Meaning, simply</th></tr>
+    <tr><td>Blitzkrieg / Blitzscaling</td><td>Win through surprise, speed and overwhelming force. Blitzscaling (Reid Hoffman): put speed over efficiency, spend fast and grab the market before rivals react (PayPal, OpenAI, Oppo/Vivo)</td></tr>
+    <tr><td>Kintsugi</td><td>Japanese art of repairing cracks with gold. Organisations should value their setbacks and learn from them (Google Graveyard, Rishihood's Wall of Failure)</td></tr>
+    <tr><td>Isomorphism (institutional)</td><td>Organisations start to look alike over time. It gives legitimacy and survival but reduces innovation</td></tr>
+    <tr><td>Schwerpunkt</td><td>"Centre of gravity / focal point": concentrate force at the decisive point; every organisation has an Achilles heel</td></tr>
+    <tr><td>Fabian strategy</td><td>Avoid big direct battles; wear the enemy down slowly through small fights and supply disruption</td></tr>
+    <tr><td>Red Queen effect</td><td>You must keep evolving just to stay in place; standing still means falling behind</td></tr>
+    <tr><td>Blue Ocean strategy</td><td>Create a new, uncontested market instead of fighting in a crowded "red ocean"</td></tr>
+    <tr><td>Zugzwang</td><td>Chess: every move makes things worse. Caused by inertia, over-regulation, sunk costs. Cure: add a third option, buy time, or accept a controlled sacrifice</td></tr>
+    <tr><td>Pyrrhic victory</td><td>A win that costs so much it is effectively a defeat</td></tr>
+    <tr><td>Apostatic selection</td><td>Predators hunt the common type, so rare types survive. Being different can protect you</td></tr>
+    <tr><td>Potemkin village</td><td>A fake front built to hide a bad reality (e.g. window-dressed accounts)</td></tr>
+    <tr><td>Madman theory</td><td>Appear unpredictable or irrational so opponents fear provoking you</td></tr>
+    <tr><td>Poison pill</td><td>A takeover defence: existing shareholders get to buy extra shares cheaply, diluting a hostile buyer</td></tr>
+    <tr><td>Empty Chair (Empty Fort) strategy</td><td>A bluff: show confidence and openness when weak so the enemy suspects a trap and backs off</td></tr>
+    <tr><td>Kurogo</td><td>Stagehands in black in Japanese theatre, "invisible" by agreement. Roles that are present but treated as unseen</td></tr>
+    <tr><td>Burning platform</td><td>A crisis so obvious that change becomes urgent (Kotter step 1)</td></tr>
+    <tr><td>Zombie company</td><td>Interest coverage below 1× for 3 years; kept alive by rolled-over loans</td></tr>
+    <tr><td>Evergreening</td><td>A new loan given just to repay the old one, hiding a bad loan</td></tr>
+    <tr><td>Diworsification</td><td>Diversification that makes the company worse (Peter Lynch)</td></tr>
+    <tr><td>Gemba</td><td>"The real place": go to the shop floor to see problems</td></tr>
+    <tr><td>Tunnelling</td><td>A controlling owner moves value out to their own firms at minority shareholders' cost</td></tr>
+    <tr><td>Proxy advisory firm</td><td>Advises institutional investors how to vote (IiAS, InGovern, SES)</td></tr>
+    <tr><td>Greenwashing</td><td>False or exaggerated green claims</td></tr>
+  </table>
+</section>
+
+<section class="topic" id="companies">
+  <h3>🇮🇳 10 Indian examples to reuse everywhere</h3>
+  <table>
+    <tr><th>Company</th><th>Use it for</th></tr>
+    <tr><td><b>Haldiram's</b></td><td>Strategy as direction, market development, organic growth</td></tr>
+    <tr><td><b>Amul</b></td><td>Mission, TOWS SO strategy, forward integration (parlours), product development</td></tr>
+    <tr><td><b>Tata Group / Titan</b></td><td>3 levels of strategy, combination strategy, Tanishq differentiation, Tata–Mistry governance, Tata Steel–Corus (failed M&A), Tata Steel–Bhushan (IBC)</td></tr>
+    <tr><td><b>Reliance / Jio</b></td><td>Corporate vs SBU vs functional, growth strategy, cost leadership, backward integration, Jio Financial demerger</td></tr>
+    <tr><td><b>ITC</b></td><td>Diversification (related and unrelated), BCG (cigarettes = cash cow), ITC Hotels demerger</td></tr>
+    <tr><td><b>Nokia</b></td><td>Environmental scanning failure, technology-shift trigger</td></tr>
+    <tr><td><b>Patanjali</b></td><td>Five Forces (new entrant), related diversification</td></tr>
+    <tr><td><b>Zerodha / Hero Cycles</b></td><td>Strategic competence, VRIO / value chain, backward integration</td></tr>
+    <tr><td><b>Jet Airways</b></td><td>Late retrenchment, WT strategy, over-leverage, IBC liquidation (2024)</td></tr>
+    <tr><td><b>Satyam / Snapdeal / Bajaj</b></td><td>Governance failure and tunnelling / 7S execution failure / demerger and exit</td></tr>
+  </table>
+</section>
+
+<section class="topic" id="checklist">
+  <h3>✅ Final checklist <span class="progress" id="prog"></span></h3>
+  <p class="muted">Tick what you can explain without looking. Your ticks are saved in this browser.</p>
+  <div class="cols check" id="checks">
+    <div>
+      <b>Foundations & analysis</b>
+      <label><input type="checkbox">Mission → tactic (9 blocks) + Policy vs Strategy</label>
+      <label><input type="checkbox">10 principles · 4-stage SM model · POLC</label>
+      <label><input type="checkbox">Corporate / SBU / Functional levels</label>
+      <label><input type="checkbox">Scanning, forecasting, scenarios</label>
+      <label><input type="checkbox">PESTEL</label>
+      <label><input type="checkbox">Porter's 5 Forces</label>
+      <label><input type="checkbox">SWOT · TOWS</label>
+      <label><input type="checkbox">Value chain (5 primary + 4 support)</label>
+      <label><input type="checkbox">4 competencies · VRIO · 4 resources</label>
+      <b>Growth</b>
+      <label><input type="checkbox">Stability / Growth / Retrenchment / Combination</label>
+      <label><input type="checkbox">Ansoff matrix + risk order</label>
+      <label><input type="checkbox">Related vs unrelated diversification</label>
+      <label><input type="checkbox">Backward / forward / horizontal integration</label>
+      <label><input type="checkbox">Organic vs inorganic · 5 entry modes</label>
+      <label><input type="checkbox">Porter generic · leader/challenger/follower/nicher</label>
+      <label><input type="checkbox">Merger vs acquisition · friendly vs hostile</label>
+      <label><input type="checkbox">Synergy types · why M&A fails · due diligence</label>
+      <label><input type="checkbox">JV vs alliance · why JVs fail</label>
+      <label><input type="checkbox">BCG · GE (weighted calc) · Hofer</label>
+    </div>
+    <div>
+      <b>Execution & control</b>
+      <label><input type="checkbox">7S (hard vs soft, shared values centre)</label>
+      <label><input type="checkbox">Balanced Scorecard + cause-effect chain</label>
+      <label><input type="checkbox">Structural / functional / behavioural implementation</label>
+      <label><input type="checkbox">Suitability, Acceptability, Feasibility · CSFs</label>
+      <label><input type="checkbox">Premise control, surveillance, special alert</label>
+      <label><input type="checkbox">Six Sigma DMAIC · MBO · MBE · SIS</label>
+      <b>Distress & restructuring</b>
+      <label><input type="checkbox">5 triggers · early warning signs</label>
+      <label><input type="checkbox">Liquidity vs solvency + acid test</label>
+      <label><input type="checkbox">Altman Z (formula + zones)</label>
+      <label><input type="checkbox">5 turnaround stages</label>
+      <label><input type="checkbox">4 pillars + IBM</label>
+      <label><input type="checkbox">Financial toolkit: haircut, debt-for-equity</label>
+      <label><input type="checkbox">IBC 6 steps, CoC, 29A, 330 days, waterfall</label>
+      <label><input type="checkbox">Divest vs demerge vs carve-out vs spin-off</label>
+      <label><input type="checkbox">6 operational levers · Nissan · lean wastes</label>
+      <label><input type="checkbox">Functional/divisional/matrix · Kotter · Schein · Mendelow</label>
+      <b>Governance & ESG</b>
+      <label><input type="checkbox">Agency vs principal–principal · tunnelling</label>
+      <label><input type="checkbox">Exec / NED / ID · 1/3, 1/2, 2/3 rules</label>
+      <label><input type="checkbox">RPT approval process · committees · Tricker</label>
+      <label><input type="checkbox">Satyam · Tata–Mistry · VW</label>
+      <label><input type="checkbox">Friedman vs Freeman · Carroll · CSR 2%</label>
+      <label><input type="checkbox">ESG (G first) · BRSR · materiality · greenwashing</label>
+      <label><input type="checkbox">All 30 Quiz 4 numericals done</label>
+    </div>
+  </div>
+</section>
+
+<p class="muted" style="text-align:center;margin-top:30px">Built from your syllabus, class PPTs, Practice Question Bank (100 Qs), Minor Quiz 4 Set B and Quiz 1 solutions. Good luck tomorrow! 🍀</p>
+</main>
+</div>
+<script>
+(function(){
+  var KEY='sbg-notes-checks-v1';
+  var boxes=document.querySelectorAll('#checks input[type=checkbox]');
+  var saved={};
+  try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  function update(){
+    var n=0;boxes.forEach(function(b){if(b.checked)n++});
+    document.getElementById('prog').textContent='('+n+' / '+boxes.length+' done)';
+  }
+  boxes.forEach(function(b,i){
+    if(saved[i])b.checked=true;
+    b.addEventListener('change',function(){
+      saved[i]=b.checked;
+      try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}
+      update();
+    });
+  });
+  update();
+})();
+</script>
+</body>
+</html>
